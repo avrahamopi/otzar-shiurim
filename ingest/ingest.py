@@ -222,7 +222,10 @@ TITLE_RE = re.compile(r"<h1[^>]*>(.*?)</h1>|<title>(.*?)</title>", re.S | re.I)
 HREF_RE = re.compile(r"""href=["']([^"'#]+)["']""", re.I)
 
 
-def crawl(cfg, skip=frozenset()):
+CRAWL_STATE = DATA / "crawl_state.json"
+
+
+def crawl(cfg, skip=frozenset(), state=None):
     """Breadth-first crawl of one yeshiva site. cfg = {"start": [urls], "follow": regex,
     "max_pages": n}. Yields one shiur per page that links an audio file."""
     import html, time
@@ -234,19 +237,31 @@ def crawl(cfg, skip=frozenset()):
         url = queue.pop(0)
         if url in skip:  # lesson page already ingested on an earlier run
             continue
+        if state is not None and url in state and url not in cfg["start"]:
+            # a page without audio seen on an earlier run: don't spend the budget on it again,
+            # but still follow the links it had
+            for u in state[url]:
+                if u not in seen:
+                    seen.add(u); queue.append(u)
+            continue
         n += 1
         try:
             body = get(url)
         except Exception:
             continue
+        found = []
         for h in HREF_RE.findall(body):
             u = urllib.parse.urljoin(url, html.unescape(h))
-            if urllib.parse.urlparse(u).netloc == host and u not in seen and follow.search(urllib.parse.unquote(u)):
-                seen.add(u); queue.append(u)
+            if urllib.parse.urlparse(u).netloc == host and follow.search(urllib.parse.unquote(u)):
+                found.append(u)
+                if u not in seen:
+                    seen.add(u); queue.append(u)
         mp3 = list(dict.fromkeys(MP3_RE.findall(body)))
         if len(mp3) > 1:  # a listing page, or a lesson page with a sidebar: keep the file named after this page's id
             pid = re.search(r"[?&]id=(\d+)", url)
             mp3 = [m for m in mp3 if pid and re.search(rf"/{pid.group(1)}\.(?:mp3|m4a)$", m)]
+        if not mp3 and state is not None:
+            state[url] = sorted(set(found))
         if mp3:
             m = TITLE_RE.search(body)
             title = re.sub(r"<[^>]+>|\s+", " ", html.unescape(next(g for g in m.groups() if g) if m else "")).strip()
@@ -364,7 +379,9 @@ def main():
         n = 0
         try:
             done = {s_.get("src") for s_ in known.values() if s_.get("y") == yid and s_.get("src")}
-            for les in crawl(c["crawl"], done):
+            st = json.loads(CRAWL_STATE.read_text()) if CRAWL_STATE.exists() else {}
+            st.setdefault(yid, {})
+            for les in crawl(c["crawl"], done, st[yid]):
                 if les["a"] in have_audio or not les["title"]:
                     continue
                 s = tag(les["title"])
@@ -374,6 +391,7 @@ def main():
                 have_audio.add(les["a"])
                 new.append(s)
                 n += 1
+            CRAWL_STATE.write_text(json.dumps(st, ensure_ascii=False))
             print(f"ok   {yid} (crawl: {n} new)", flush=True)
             save()
         except Exception as ex:

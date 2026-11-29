@@ -57,7 +57,7 @@ jobs:
         run: |
           git config user.name "shiurim-bot"
           git config user.email "shiurim-bot@users.noreply.github.com"
-          git add data/shiurim.json
+          git add data/shiurim.json data/crawl_state.json 2>/dev/null || git add data/shiurim.json
           git commit -m "update shiurim" || echo "no changes"
           git pull --rebase -X theirs origin main && git push || echo "could not save shiurim.json"
       - name: Publish dist/ to the gh-pages branch (served by GitHub Pages)

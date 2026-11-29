@@ -258,8 +258,8 @@ $("openF").addEventListener("click",()=>setF(true));$("closeF").addEventListener
 
 /* ---------- yeshivot directory ---------- */
 const nCon=withData.length,nCh=Object.keys(CH).filter(k=>!k.startsWith("_")&&CH[k].youtube&&!withData.includes(k)).length;
-$("ylead").textContent=`${D.yeshivot.length} ישיבות מרשימת איגוד ישיבות ההסדר, מהצפון לדרום. ${nCon} כבר משדרות באתר, ועוד ${nCh} בדרך.`;
-$("srcnote").textContent=`השיעורים נמשכים מאתרי הישיבות, מערוצי היוטיוב שלהן ומארכיון מורשת הרב דרוקמן. עודכן ב-${D.updated}. הנושא והרב מתויגים אוטומטית לפי הכותרת.`;
+$("ylead").textContent=`${D.yeshivot.length} ישיבות מרשימת איגוד ישיבות ההסדר, מהצפון לדרום. ${nCon} כבר משדרות באתר${nCh?`, ועוד ${nCh} בדרך`:""}.`;
+$("srcnote").textContent=`השיעורים נמשכים מהפודקאסטים של הישיבות, מאתרי הישיבות, מערוצי היוטיוב שלהן ומארכיון מורשת הרב דרוקמן. עודכן ב-${D.updated}. הנושא והרב מתויגים אוטומטית לפי הכותרת.`;
 function renderY(){
  const q=norm($("yq").value.trim());
  const ys=D.yeshivot.filter(y=>!q||norm(y.n+" "+y.heads+" "+y.reg).includes(q));
