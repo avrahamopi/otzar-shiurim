@@ -1,5 +1,89 @@
 [
 {
+"t": "הלל מאלי | לגלול את האבן מעל פי הבאר | מוסיף והולך האור",
+"r": "",
+"c": "אמונה ומחשבה",
+"y": "otniel",
+"v": "HjBATld4Wdc",
+"d": null,
+"dt": "2026-12-01"
+},
+{
+"t": "הרב אמנון דוקוב | גדול המעשה יותר מן העושה | מוסיף והולך האור",
+"r": "הרב אמנון דוקוב",
+"c": "אמונה ומחשבה",
+"y": "otniel",
+"v": "m6PniCUGuw0",
+"d": null,
+"dt": "2026-12-01"
+},
+{
+"t": "הרב רא\"ם הכהן | תורה שמאירה את העולם | מוסיף והולך האור",
+"r": "הרב רא\"ם הכהן",
+"c": "אמונה ומחשבה",
+"y": "otniel",
+"v": "bTHzGovHMtw",
+"d": null,
+"dt": "2026-12-01"
+},
+{
+"t": "נביאים ראשונים -נדודי הארון בארץ פלישתים | שמואל א פרק ה | הרב טוביה ליפשיץ שליט\"א",
+"r": "הרב טוביה ליפשיץ",
+"c": "תנ\"ך",
+"y": "hakotel",
+"v": "fEwxP_V3XDI",
+"d": null,
+"dt": "2026-12-01"
+},
+{
+"t": "מהות החופה והבנת השיטות בפוסקים - סימן סא",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://anchor.fm/s/118d58694/podcast/play/130445698/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F9f81b6e3-8e4a-4f47-7626-2db71d8a019c.m4a",
+"d": 48,
+"dt": "2026-12-01",
+"id": "fef5e2a3-f461-4030-b863-cdaa5d68459d",
+"sr": "חופה וקידושין - מבית הר עציון"
+},
+{
+"t": "מסכת ערכין דף י''ד",
+"r": "רבני הישיבה",
+"c": "גמרא",
+"y": "tekoa",
+"v": null,
+"a": "https://pinecast.com/listen/a0a1f554-ae5a-4f9f-8492-2bc7a3feb6cf.m4a?source=rss&ext=asset.m4a",
+"d": 31,
+"dt": "2026-12-01",
+"id": "https://pinecast.com/guid/a0a1f554-ae5a-4f9f-8492-2bc7a3feb6cf",
+"sr": "דף יומי: ישיבת תקוע"
+},
+{
+"t": "חנוכה - יוצאים מהיאוש",
+"r": "הרב מרדכי פרומר",
+"c": "מועדים",
+"y": "maalot",
+"v": null,
+"a": "https://yesmalot-podcast.media-384.workers.dev/maalot-shem-mishmuel/audio/yesmalot-f20959f892e66d63.mp3",
+"d": 14,
+"dt": "2026-12-01",
+"id": "yesmalot-f20959f892e66d63",
+"sr": "שם משמואל | הרב מרדכי פרומר | ישיבת מעלות"
+},
+{
+"t": "איך להפסיק להשוות - לכל אחד יש תפקיד מיוחד בכתרו של מלך",
+"r": "הרב מאיר בזק",
+"c": "אמונה ומחשבה",
+"y": "maalot",
+"v": null,
+"a": "https://yesmalot-podcast.media-384.workers.dev/maalot-etzot/audio/yesmalot-yt-c4ccIbFdoAI.mp3",
+"d": 2,
+"dt": "2026-12-01",
+"id": "yesmalot-yt-c4ccIbFdoAI",
+"sr": "שיעורים קצרים לדרך - עצות טובות לחיים טובים | הרב מאיר בזק | ישיבת מעלות"
+},
+{
 "t": "זבחים | שיעור #101 - פרק חמישי - שיעור שישי (סוגיית שיירי הדם בקורבנות) | הרב רא\"ם הכהן",
 "r": "הרב רא\"ם הכהן",
 "c": "גמרא",
@@ -166,6 +250,30 @@
 "dt": "2026-11-30",
 "id": "https://pinecast.com/guid/29ecb8ab-7712-4dc2-87fd-e3d34a43c9cc",
 "sr": "ליקוטי מוהר\"ן"
+},
+{
+"t": "סימן ר\"ג | בורא פרי האדמה - מה מוגדר כאילן ומה מוגדר כשיח? | הרב אמיתי בר תקוה",
+"r": "הרב אמיתי בר תקווה",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://anchor.fm/s/119f7e8dc/podcast/play/130400719/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F1b5bba41-1618-de80-0042-73b3e268614a.mp3",
+"d": 5,
+"dt": "2026-11-30",
+"id": "3574a0ed-107d-47a1-b779-fd4d962d55fd",
+"sr": "אורח חיים בשנה - ההרחבה היומית"
+},
+{
+"t": "חנוכה בתורת הרב קוק זצ\"ל - חלק 2",
+"r": "רבני הישיבה",
+"c": "מועדים",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/ed0bdcf4/d413c69b.mp3",
+"d": 42,
+"dt": "2026-11-30",
+"id": "60080618-43a3-4712-b34f-85f956f47cd8",
+"sr": "נושאים מרכזיים בתורת הרב קוק זצ\"ל | הרב אהרן פרידמן (ישיבת כרם ביבנה)"
 },
 {
 "t": "שיחת הכנה לחנוכה בקהילת חיי נפש | שיעור באידיש מאת מרן הרב אשר וייס שליט\"א (תשפ\"ז)",
@@ -328055,5 +328163,115 @@
 "d": null,
 "dt": "",
 "src": "https://www.yavinoam.org/index2.php?id=4998&lang=HEB"
+},
+{
+"t": "זמן הדלקת נרות ותפילת ערבית",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7140.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7140&lang=HEB"
+},
+{
+"t": "העיקר החיצוניות?",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7139.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7139&lang=HEB"
+},
+{
+"t": "המדליק בשנתי חצרות וזמן הדלקה לשיטת הרמב\"ם",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7138.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7138&lang=HEB"
+},
+{
+"t": "הדלקה בבית הכנסת",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7137.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7137&lang=HEB"
+},
+{
+"t": "פרשת מקץ - הדרך לקרב את השונא",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4615.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=4615&lang=HEB"
+},
+{
+"t": "האדם מחפש משמעות...",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6653.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6653&lang=HEB"
+},
+{
+"t": "הרב אליעזר קשתיאל - שלושה כוחות בתרבות - אורות התחיה תחילת פסקה יח’ - 25",
+"r": "הרב אליעזר קשתיאל",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6648.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6648&lang=HEB"
+},
+{
+"t": "קניין תורה - הרב אליעזר קשתיאל - היחס הרגשי ללימוד (2)",
+"r": "הרב אליעזר קשתיאל",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6594.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6594&lang=HEB"
+},
+{
+"t": "קניין תורה - הרב אליעזר קשתיאל - סוג הלימוד שמביא לקניין (1)",
+"r": "הרב אליעזר קשתיאל",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6586.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6586&lang=HEB"
+},
+{
+"t": "לשים את הדברים על השולחן...",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6466.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6466&lang=HEB"
 }
 ]
