@@ -1,5 +1,116 @@
 [
 {
+"t": "שיעור כללי הדלקת נרות חנוכה | מו\"ר רה\"י הרב ברוך וידר שליט\"א",
+"r": "הרב ברוך וידר",
+"c": "גמרא",
+"y": "hakotel",
+"v": "KFqmjHpd_JU",
+"d": null,
+"dt": "2026-12-02"
+},
+{
+"t": "שיעור כללי הדלקת נרות חנוכה | מו\"ר רה\"י הרב ברוך וידר שליט\"א",
+"r": "הרב ברוך וידר",
+"c": "גמרא",
+"y": "hakotel",
+"v": "R6hPdl9aOSw",
+"d": null,
+"dt": "2026-12-02"
+},
+{
+"t": "שיעור כללי בפרקי אבות בענייני חנוכה | כג' כסליו תשפ\"ז | רה\"י הרב אריאל ברקאי",
+"r": "הרב אריאל ברקאי",
+"c": "גמרא",
+"y": "k8",
+"v": "f3wrtvsRHZA",
+"d": null,
+"dt": "2026-12-02"
+},
+{
+"t": "Vayishlach | What Happened to Dina?",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://traffic.libsyn.com/secure/kmtt/Vayishlach5787_RYEtshalom.mp3?dest-id=12657",
+"d": 61,
+"dt": "2026-12-02",
+"id": "c65330fb-7927-490f-b624-a4b3f853463f",
+"sr": "KMTT - the Torah Podcast"
+},
+{
+"t": "בין ישראל לעמים | 9 | גר תושב (א)",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://traffic.libsyn.com/secure/torah/09_bein-yisrael-laamim_5787_rnbuchs.mp3?dest-id=410397",
+"d": 41,
+"dt": "2026-12-02",
+"id": "ac23c2eb-2cc1-4e52-a358-1cdea5cb5dbe",
+"sr": "קש\"ת"
+},
+{
+"t": "הרב שאול אלעזר שנלר | וישב חנוכה תשפ\"ז",
+"r": "הרב שאול אלעזר",
+"c": "מועדים",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/2902ad1d/70a863f1.mp3",
+"d": 7,
+"dt": "2026-12-02",
+"id": "42a9dc58-ba76-41b7-88c5-276eaa19e29e",
+"sr": "כרם ביבנה - פרשת השבוע (רבנים ובוגרים)"
+},
+{
+"t": "Rabbi Menachem Mendel Blachman | Vayeshev Chanukah 5787",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/c8e16bda/1c6a6a54.mp3",
+"d": 19,
+"dt": "2026-12-02",
+"id": "a57f1cee-7646-4425-ab7c-6ea0fc386cb4",
+"sr": "Kerem B'Yavneh Parsha Podcast"
+},
+{
+"t": "Rabbi Dani Zuckerman | Miketz Chanukah 5787",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/d4701fe8/c51b2164.mp3",
+"d": 6,
+"dt": "2026-12-02",
+"id": "212eff0c-b882-486b-bc5d-34329de88075",
+"sr": "Kerem B'Yavneh Parsha Podcast"
+},
+{
+"t": "מסכת ערכין דף ט''ו",
+"r": "רבני הישיבה",
+"c": "גמרא",
+"y": "tekoa",
+"v": null,
+"a": "https://pinecast.com/listen/8044076c-93fe-4b1e-885b-99898543e063.m4a?source=rss&ext=asset.m4a",
+"d": 32,
+"dt": "2026-12-02",
+"id": "https://pinecast.com/guid/8044076c-93fe-4b1e-885b-99898543e063",
+"sr": "דף יומי: ישיבת תקוע"
+},
+{
+"t": "איך לא לאבד את הכיוון? | אגדתא חנוכה תשפ״ז – שיעור 3 | הרב בן ציון אלגאזי",
+"r": "הרב בן ציון",
+"c": "מועדים",
+"y": "ramat-gan",
+"v": null,
+"a": "https://api.spreaker.com/download/episode/76586994/lesson.mp3",
+"d": 32,
+"dt": "2026-12-02",
+"id": "https://api.spreaker.com/episode/76586994",
+"sr": "ישיבת רמת גן - אגדתא - הרב בן ציון אלגאזי"
+},
+{
 "t": "הלל מאלי | לגלול את האבן מעל פי הבאר | מוסיף והולך האור",
 "r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
@@ -85,7 +196,7 @@
 },
 {
 "t": "מוסיף והולך האור | עולים קומה מתוך המלחמה",
-"r": "",
+"r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
 "y": "otniel",
 "v": "uovYfR261TQ",
@@ -112,7 +223,7 @@
 },
 {
 "t": "איילת חריב | לנשום את המקום | מוסיף והולך האור",
-"r": "",
+"r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
 "y": "otniel",
 "v": "ieKvIU37HAY",
@@ -277,6 +388,15 @@
 "dt": "2026-12-01",
 "id": "230660c1-6588-4d8d-8a48-610a39c8558e",
 "sr": "חובת הלבבות | הרב יהושוע וידר"
+},
+{
+"t": "Hilchos Tzedaka & Hilchos Chanukah: Supplying עניים with Oil & Candles | by Rav Asher Weiss | 5787",
+"r": "",
+"c": "אמונה ומחשבה",
+"y": "afikei-daat",
+"v": "tQGyEuFDnEM",
+"d": null,
+"dt": "2026-12-01"
 },
 {
 "t": "זבחים | שיעור #101 - פרק חמישי - שיעור שישי (סוגיית שיירי הדם בקורבנות) | הרב רא\"ם הכהן",
@@ -328480,5 +328600,170 @@
 "d": null,
 "dt": "",
 "src": "https://www.yavinoam.org/index2.php?id=6466&lang=HEB"
+},
+{
+"t": "סוד השכנוע וסוד ההתיוונות",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7142.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7142&lang=HEB"
+},
+{
+"t": "פרשת האזינו - ההשגחה שיש בתורה - הרב אליעזר קשתיאל",
+"r": "הרב אליעזר קשתיאל",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6545.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6545&lang=HEB"
+},
+{
+"t": "הרב אליעזר קשתיאל - פורים - התפילה וההשתדלות בחג",
+"r": "הרב אליעזר קשתיאל",
+"c": "מועדים",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6905.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6905&lang=HEB"
+},
+{
+"t": "כבתה אין זקוק לה - לימוד בדרך הדלקת האור",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/3741.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=3741&lang=HEB"
+},
+{
+"t": "דין הדלקת נרות חנוכה באקווריום",
+"r": "רבני הישיבה",
+"c": "הלכה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/3740.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=3740&lang=HEB"
+},
+{
+"t": "פרשת וישב - התמודדות עם קשיים",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4607.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4607&lang=HEB"
+},
+{
+"t": "פרשת ויגש - השגחה ובחירה",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4627.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4627&lang=HEB"
+},
+{
+"t": "פרשת וישלח - מידת האמת",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4589.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4589&lang=HEB"
+},
+{
+"t": "פרשת ויצא - שליטה על כוחות הנפש",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4565.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4565&lang=HEB"
+},
+{
+"t": "פרשת תולדות - מעלת העמל ופחיתות הבטל",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4540.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4540&lang=HEB"
+},
+{
+"t": "פרשת חיי שרה - תמימות המעשה",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4525.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4525&lang=HEB"
+},
+{
+"t": "פרשת וירא - \"יראה ואהבה\"",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4514.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4514&lang=HEB"
+},
+{
+"t": "פרשת לך לך - \"ספר הישר זה ספר אברהם יצחק ויעקב\"",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4494.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4494&lang=HEB"
+},
+{
+"t": "פרשת נח - כוחה של אחדות",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4488.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4488&lang=HEB"
+},
+{
+"t": "פרשת בראשית - תפילה",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/4486.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=4486&lang=HEB"
 }
 ]
