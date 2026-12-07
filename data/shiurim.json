@@ -103,7 +103,7 @@
 },
 {
 "t": "When to Light Neiros Chanukah | Weekly Shiur by Rav Asher Weiss Shlita | 5787",
-"r": "",
+"r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
 "y": "afikei-daat",
 "v": "tnWG4Eeg8hY",
@@ -112,7 +112,7 @@
 },
 {
 "t": "Thoughts on my Father's Eleventh Yahrtzeit | by Rav Asher Weiss Shlita | 5787",
-"r": "",
+"r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
 "y": "afikei-daat",
 "v": "PqcxVtmELnM",
@@ -166,6 +166,30 @@
 "dt": "2026-12-06",
 "id": "0b3a188a-a458-41d3-b130-424db53dd8fb",
 "sr": "שיחות שבועיות תשפ\"ז ברכת משה"
+},
+{
+"t": "סימנים רי\"ג - רט\"ו | עניית אמן | הרב אמיתי בר תקוה",
+"r": "הרב אמיתי בר תקווה",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://anchor.fm/s/119f7e8dc/podcast/play/130814097/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F4d97dcef-5427-e4fd-6a5d-71eadf26c6f7.mp3",
+"d": 5,
+"dt": "2026-12-06",
+"id": "1519a895-6e42-4eba-b9f8-8ed249871a63",
+"sr": "אורח חיים בשנה - ההרחבה היומית"
+},
+{
+"t": "חנוכה והאתגר של דורנו – הרב עודד מיטלמן ור' יהונתן לואיס | חנוכה בישיבת ירוחם",
+"r": "הרב עודד מיטלמן",
+"c": "מועדים",
+"y": "yeruham",
+"v": null,
+"a": "https://anchor.fm/s/10f7a9774/podcast/play/130311125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437909006-44100-2-eb7e499ebaa08.mp3",
+"d": 46,
+"dt": "2026-12-06",
+"id": "056b34c6-c60a-4247-84fe-91799d82f1c3",
+"sr": "ממדבר מתנה – הפודקאסט של ישיבת ההסדר ירוחם"
 },
 {
 "t": "נרות חנוכה זכר למנורת המקדש -הרב שלמה טובול | שיעור קצר לחנוכה | נר שני Iישיבת הכותל",
@@ -332867,5 +332891,27 @@
 "d": null,
 "dt": "",
 "src": "https://www.yavinoam.org/index2.php?id=2375&lang=HEB"
+},
+{
+"t": "צרעת- על מה ולמה",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6341.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6341&lang=HEB"
+},
+{
+"t": "ארבעת הקושיות של מה נשתנה בימינו",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6335.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6335&lang=HEB"
 }
 ]
