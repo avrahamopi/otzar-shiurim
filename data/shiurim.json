@@ -1,5 +1,65 @@
 [
 {
+"t": "Miketz | Yosef's Brilliant Interpretation; and Psalm 30",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://traffic.libsyn.com/secure/kmtt/Miketz-Chanuka5787_RYEtshalom.mp3?dest-id=12657",
+"d": 60,
+"dt": "2026-12-09",
+"id": "13fb6cef-3dae-4324-9640-8a153da9d85a",
+"sr": "KMTT - the Torah Podcast"
+},
+{
+"t": "הרב ידידיה כהנא | מקץ חנוכה תשפ\"ז",
+"r": "הרב ידידיה כהנא",
+"c": "מועדים",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/7dc28906/71217e96.mp3",
+"d": 8,
+"dt": "2026-12-09",
+"id": "9e2f5af0-5552-4ff8-be69-1bc2721b1255",
+"sr": "כרם ביבנה - פרשת השבוע (רבנים ובוגרים)"
+},
+{
+"t": "הרב שרון יוסט | מקץ חנוכה תשפ\"ז",
+"r": "הרב שרון יוסט",
+"c": "מועדים",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/3667971a/f056cba0.mp3",
+"d": 5,
+"dt": "2026-12-09",
+"id": "57e646ad-cf92-4ac4-92f9-d151f62e6083",
+"sr": "כרם ביבנה - פרשת השבוע (רבנים ובוגרים)"
+},
+{
+"t": "מסכת ערכין דף כ''ב",
+"r": "רבני הישיבה",
+"c": "גמרא",
+"y": "tekoa",
+"v": null,
+"a": "https://pinecast.com/listen/a718d50f-0015-4097-8598-cad82c220667.m4a?source=rss&ext=asset.m4a",
+"d": 31,
+"dt": "2026-12-09",
+"id": "https://pinecast.com/guid/a718d50f-0015-4097-8598-cad82c220667",
+"sr": "דף יומי: ישיבת תקוע"
+},
+{
+"t": "הלכות חנוכה - סוף הזמן, שמנים ותפילות",
+"r": "הרב שמואל אריאל",
+"c": "הלכה",
+"y": "yeruham",
+"v": null,
+"a": "https://anchor.fm/s/fb9137b8/podcast/play/130933324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438762733-44100-2-c663dada7789c.mp3",
+"d": 60,
+"dt": "2026-12-09",
+"id": "7faa0075-20db-4d62-8ac0-d2e11a15d88b",
+"sr": "הלכה – הרב שמואל אריאל"
+},
+{
 "t": "שיחה שבועית | הרב יעקב נגן | ניסי חנוכה בימים ההם בזמן הזה",
 "r": "הרב יעקב נגן",
 "c": "מועדים",
@@ -199,7 +259,7 @@
 },
 {
 "t": "מעץ הדעת לעץ החיים-הבינה המלאכותית ותיקון העולם-מבט מבפנים של מפתח טכנולוגיות l AI מר עופר סולומון",
-"r": "",
+"r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
 "y": "hakotel",
 "v": "-4gb_k0eN64",
@@ -265,6 +325,18 @@
 "dt": "2026-12-08",
 "id": "5bc54c18-d87e-45fc-bb3d-34268da71dec",
 "sr": "דף יומי הר עציון - ערכין"
+},
+{
+"t": "מלכים ב' פרק ט\"ז | חטאי אחז | הרב ספי אליאש",
+"r": "הרב ספי אליאש",
+"c": "תנ\"ך",
+"y": "har-etzion",
+"v": null,
+"a": "https://anchor.fm/s/11890f060/podcast/play/130996244/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F4726bbba-6e7a-be64-ceef-1381ad89f328.mp3",
+"d": 9,
+"dt": "2026-12-08",
+"id": "d8183d5b-5fd2-4000-a0dd-c41bf0d152bb",
+"sr": "שניים ליום - מסיימים תנ\"ך בשנה"
 },
 {
 "t": "לייב יום עיון בנושא AI | חנוכה שמח!",
@@ -333390,5 +333462,60 @@
 "d": null,
 "dt": "",
 "src": "https://www.yavinoam.org/index2.php?id=6335&lang=HEB"
+},
+{
+"t": "לדעת להעריך את חיי השיגרה",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6189.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6189&lang=HEB"
+},
+{
+"t": "פרשת יתרו",
+"r": "רבני הישיבה",
+"c": "פרשת השבוע",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6197.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6197&lang=HEB"
+},
+{
+"t": "איהו קמבעית נפשיה (האדם מפחיד את עצמו)",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6210.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6210&lang=HEB"
+},
+{
+"t": "תרומה",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6218.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6218&lang=HEB"
+},
+{
+"t": "מהות בגדי הכהונה",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "avinoam",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/6231.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yavinoam.org/index2.php?id=6231&lang=HEB"
 }
 ]
