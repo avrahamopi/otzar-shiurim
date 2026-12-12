@@ -1,0 +1,793 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>הרב אליעזר קשתיאל · אוצר שיעורי הישיבות</title>
+  <link>https://avrahamopi.github.io/otzar-shiurim/</link>
+  <atom:link href="https://avrahamopi.github.io/otzar-shiurim/feeds/rav-32a49b52.xml" rel="self" type="application/rss+xml"/>
+  <language>he</language>
+  <description>שיעורי הרב אליעזר קשתיאל.</description>
+  <itunes:author>אוצר שיעורי הישיבות</itunes:author>
+  <itunes:owner><itunes:name>YOUR NAME</itunes:name><itunes:email>you@example.com</itunes:email></itunes:owner>
+  <itunes:image href="https://avrahamopi.github.io/otzar-shiurim/feeds/cover.jpg"/>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>הרב אליעזר קשתיאל | שיעור להושענא רבה</title>
+   <description>הרב אליעזר קשתיאל · ישיבת נצר מטעי · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://media.transistor.fm/628f5f3a/93354b57.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/628f5f3a/93354b57.mp3</guid>
+   <pubDate>Fri, 02 Oct 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2580</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור הכנה לימים הנוראים | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת נצר מטעי · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://media.transistor.fm/280f9227/41a0bccb.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/280f9227/41a0bccb.mp3</guid>
+   <pubDate>Tue, 08 Sep 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2400</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>העולם הנסתר שבלב | הרב אליעזר קשתיאל | בכל לבבך 14</title>
+   <description>הרב אליעזר קשתיאל · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/73554628/utf_8_b_15txqnerinen16nxmdeq15dxnc5tcdm.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/73554628/utf_8_b_15txqnerinen16nxmdeq15dxnc5tcdm.mp3</guid>
+   <pubDate>Thu, 06 Aug 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2940</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המלכת ה' – דווקא ביוה"כ! | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת שדרות – אפיקי דעת · מועדים</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://sderot.org/wp-content/uploads/2026/08/9wgkd3hosQ.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://sderot.org/wp-content/uploads/2026/08/9wgkd3hosQ.mp3</guid>
+   <pubDate>Wed, 05 Aug 2026 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>והערב נא | הרב אליעזר קשתיאל | הלבוש של הגאולה</title>
+   <description>הרב אליעזר קשתיאל · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/73086244/utf_8_b_15txqnerineq15zxmdei15bxqcdxp9ep16rxmdeq15wubxaz.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/73086244/utf_8_b_15txqnerineq15zxmdei15bxqcdxp9ep16rxmdeq15wubxaz.mp3</guid>
+   <pubDate>Tue, 21 Jul 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2760</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אליעזר קשתיאל | ליל הושענא רבה | תשפ"ו</title>
+   <description>הרב אליעזר קשתיאל · ישיבת נצר מטעי · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://media.transistor.fm/aea10336/a03a63b9.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/aea10336/a03a63b9.mp3</guid>
+   <pubDate>Mon, 13 Oct 2025 12:00:00 +0000</pubDate>
+   <itunes:duration>2640</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ערב הכנה לפורים | פורים תשפ"ה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת נצר מטעי · מועדים</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://media.transistor.fm/645621a9/fac7afae.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/645621a9/fac7afae.mp3</guid>
+   <pubDate>Sun, 09 Mar 2025 12:00:00 +0000</pubDate>
+   <itunes:duration>2520</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בין קדושת שבת לקדושת יו"ט הבדלת | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://anchor.fm/s/10117a064/podcast/play/99404452/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-5%2F396007911-44100-2-127d2bc04c6de.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/10117a064/podcast/play/99404452/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-5%2F396007911-44100-2-127d2bc04c6de.mp3</guid>
+   <pubDate>Wed, 05 Mar 2025 12:00:00 +0000</pubDate>
+   <itunes:duration>1440</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הציפייה למשיח בן דוד | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת שדרות – אפיקי דעת · אמונה ומחשבה
+וידאו: https://www.youtube.com/watch?v=7KpbFlkh4R4</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://sderot.org/wp-content/uploads/2026/08/7KpbFlkh4R4.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://sderot.org/wp-content/uploads/2026/08/7KpbFlkh4R4.mp3</guid>
+   <pubDate>Wed, 31 Jul 2024 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אין כבוד אלא תורה – הרב אליעזר קשתיאל | חג שבועות התשפ"ד</title>
+   <description>הרב אליעזר קשתיאל · ישיבת שדרות – אפיקי דעת · מועדים
+וידאו: https://www.youtube.com/watch?v=3v0WmTtpXFY</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://sderot.org/wp-content/uploads/2026/08/3v0WmTtpXFY.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://sderot.org/wp-content/uploads/2026/08/3v0WmTtpXFY.mp3</guid>
+   <pubDate>Tue, 11 Jun 2024 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חשיבות התורה בבנין הבית | שיעור זוגיות לנשואים | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת שדרות – אפיקי דעת · אמונה ומחשבה
+וידאו: https://www.youtube.com/watch?v=doBVK2NCb48</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://sderot.org/wp-content/uploads/2026/08/doBVK2NCb48.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://sderot.org/wp-content/uploads/2026/08/doBVK2NCb48.mp3</guid>
+   <pubDate>Sun, 06 Dec 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקה ד2+ה1- הטוב בדיעבד | למהלך האידאות בישראל | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7101.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7101.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 5- סיפור ההסטוריה | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7100.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7100.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקה ג3+ פסקה ד1- אהבת ה’ בישראל | למהלך האידאות בישראל | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7092.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7092.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 4- ישראל אור לעמים | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7091.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7091.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 3- מוסלמי+ פנייה לחבר | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7081.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7081.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 3- מוסלמי+ פנייה לחבר | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7080.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7080.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלאכת תיקון העולם - הרב אליעזר קשתיאל - אורות התחיה - פסקה טז’ 21</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6587.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6587.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מטרת התחיה היא הנבואה - הרב אליעזר קשתיאל - אורות התחיה פסקאות סה’ - סו’ - 66</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6932.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6932.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקה ב 2+פסקה ג 1- אהבת ה’ | למהלך האידאות בישראל | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7067.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7067.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - יראה - פסקאות טו’ - יח’ - לא לפחד סתם - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6907.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6907.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מה שדוחף את עמ"י לארצו - הרב אליעזר קשתיאל - אורות התחיה פסקאות סד’ - 65</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6931.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6931.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>החזרה אל הנבואה - הרב אליעזר קשתיאל - אורות התחיה פסקה סז’ - 67</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6940.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6940.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקה א- 3- לאומיות ללא אלוקיות | למהלך האידאות בישראל | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7046.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7046.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקאות א-ד- הפילוסוף | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7048.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7048.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>גילוי הסוד שבתורה - הרב אליעזר קשתיאל - אורות התחיה פסקאות סב’ - סג’ - 64</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6926.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6926.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>התשובה הגדולה - הרב אליעזר קשתיאל - אורות התחיה פסקה סח’ - 68</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6944.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6944.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקה א- 3- לאומיות ללא אלוקיות | למהלך האידאות בישראל | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7031.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7031.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>התשובה אל רוח הקודש - הרב אליעזר קשתיאל - אורות התחיה פסקה סט’ - 69</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6947.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6947.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקה א- 2- איזה מוקד קודם מבין השניים | למהלך האידאות בישראל | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7021.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7021.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - הרב אליעזר קשתיאל -הדעת בעבודת המידות</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6655.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6655.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שלום בין הנגלה לנסתר - הרב אליעזר קשתיאל - אורות התחיה פסקה ס’ - 62</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6914.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6914.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הצורך בבירור הערכים - הרב אליעזר קשתיאל - אורות התחיה פסקה נח’ - 60</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6906.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6906.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יחסי הנסתר הביקורת והשכל - הרב אליעזר קשתיאל - אורות התחיה פסקה נט’ - 61</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6908.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6908.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>זיכרון העבר וחיבורו לעתיד - המשך פסקה ה - 10 - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6443.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6443.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אליעזר קשתיאל - מטרת תרבות - אורות התחיה המשך פסקה יז’ - 24</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6647.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6647.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המלחמה בעמלק ע"י הופעת שם ה’ | הרב אליעזר קשתיאל | פורים</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · מועדים</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/2488.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/2488.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אליעזר קשתיאל - שלושה כוחות בתרבות - אורות התחיה תחילת פסקה יח’ - 25</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6648.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6648.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קניין תורה - הרב אליעזר קשתיאל - היחס הרגשי ללימוד (2)</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6594.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6594.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קניין תורה - הרב אליעזר קשתיאל - סוג הלימוד שמביא לקניין (1)</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6586.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6586.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת האזינו - ההשגחה שיש בתורה - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · פרשת השבוע</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6545.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6545.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אליעזר קשתיאל - פורים - התפילה וההשתדלות בחג</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · מועדים</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6905.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6905.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אליעזר קשתיאל - התרחבות החיים בעת הגאולה אורות התחיה - פסקה טו’ - 20</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6578.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6578.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אליעזר קשתיאל - האמונה והאהבה כבסיס לתרבות - אורות התחיה פסקה יז’ - 22</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6595.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6595.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרצון לחיות את התורה - הרב אליעזר קשתיאל - אורות התחיה פסקה יד’ - 19</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6565.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6565.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>צניעות- צניעות רוחנית וגשמית | מידות הראיה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6999.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6999.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>רצון - פיתוח הרצון א-ב | מידות הראיה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7000.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7000.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>רצון- ג-ד- ודאות שקיים רצון חופשי | מידות הראיה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7001.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7001.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שני המוקדים בעולם | למהלך האידאות בישראל | הרב אליעזר קשתיאל | 1</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7003.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7003.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תוכחה+ תיקון א-ב -יסוד התוכחה+ כיצד מתקנים | מידות הראיה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7020.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7020.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 2- הנוצרי| כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7068.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7068.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חומריות ורוחניות באומה - הרב אליעזר קשתיאל - אורות התחיה פסקה יט’ - 27</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6657.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6657.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הדרך לרוח הקודש - הרב אליעזר קשתיאל - אורות התחיה פסקה נד’ - 56</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6884.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6884.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הנגלה והנסתר בארץ ישראל - הרב אליעזר קשתיאל - אורות התחיה פסקה נה’ - 57</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6892.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6892.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חירותה של הנשמה - הרב אליעזר קשתיאל - אורות התחיה פסקה נו’ - 58</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6896.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6896.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ההכנה לרזי התורה - הרב אליעזר קשתיאל - אורות התחיה פסקה נז’ - 59</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6901.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6901.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>התחדשות התורה בגאולה - הרב אליעזר קשתיאל - אורות התחיה פסקה סא’ - 63</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6919.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6919.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרוח הישראלית - הרב אליעזר קשתיאל - אורות התחיה פסקה ע’’ - 70</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6950.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6950.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הדבקות בה’ - הרב אליעזר קשתיאל - אורות התחיה פסקה ע"ב - 72</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6961.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6961.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הכרחיות דחיית הכפירה מפני האמונה | קריאה גדולה | הרב אליעזר קשתיאל | 1</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6997.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6997.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>טיפול ידני בכפירה | קריאה גדולה | הרב אליעזר קשתיאל | 2</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6998.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6998.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תרבות שמחדירה אמונה - אורות ישראל ותחייתו פסקה כ (המשך) - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6046.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6046.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ענווה שתביא לתיקון העולם - אורות ישראל ותחייתו פסקה כ (המשך) - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6052.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6052.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תורת חי העולמים - אורות ישראל ותחייתו פסקה כ"א - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6068.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6068.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ניצחון התרבות הישראלית - אורות ישראל ותחייתו פסקה כ"C - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6087.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6087.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>השמחה הנפשית בתורה - אורות ישראל ותחייתו פסקה כ"ג - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6122.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6122.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הגבלת התרבות והשרשתה על ידי התורה- אורות ישראל ותחייתו פסקה כ"ד - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6125.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6125.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>רצון ה’ האחדותי - אורות ישראל ותחייתו פסקה כ"ה - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6136.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6136.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אמונה ואהבה במעגל המשפחתי - אורות ישראל ותחייתו פסקה כ"ו - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6163.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6163.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יחד שבטי ישראל - אורות ישראל ותחייתו פסקה כ"ז - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6164.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6164.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>גאולת ישראל - אורות ישראל ותחייתו פסקאות כח כט - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6192.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6192.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>האחדות מצד המהות - אורות ישראל ותחייתו פסקה ל - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6206.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6206.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>האחדות הסגולית של עם ישראל - אורות ישראל ותחייתו פסקה לא - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6245.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6245.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>האומה - אורות ישראל ותחייתו פסקה לב - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6246.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6246.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - יראה - פסקאות ה’ - ו’ - יראה העונש כבסיס - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6891.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6891.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - יראה - פסקאות ז’ - ח’ - למה לא מפסיקים עם יראת העונש - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6897.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6897.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - יראה - פסקאות ט’ - יב’ - לדייק את היראה - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6900.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6900.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - יראה - פסקאות יח’ - יט’ - יראה במחשבה ובמעשה - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6913.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6913.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - כבוד - פסקאות א’ - ב’ - מהו כבודו של הקב"ה? - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6925.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6925.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - כעס - הטעות שבכעס - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6939.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6939.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - סבלנות - היחס לפלורליזם - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6943.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6943.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - ענווה פסקאות א’ - ד’ - מהי הענווה - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6946.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6946.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - ענווה פסקאות ו’ - יב’ - מקומה של הגאווה - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6951.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6951.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מידות הראיה - פחדנות פסקה ד+ צדקות- מיהו הצדיק? - הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6960.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6960.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>נצחיות ומרכזיות עם ישראל - תחילת פסקה ה -9 הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6426.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6426.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תשתית התרבות הישראלית - אורות התחיה פסקה יא - הרב אליעזר קשתיאל - 16</title>
+   <description>הרב אליעזר קשתיאל · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6538.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6538.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

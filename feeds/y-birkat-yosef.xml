@@ -1,0 +1,2716 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>ישיבת ברכת יוסף · אוצר שיעורי הישיבות</title>
+  <link>https://avrahamopi.github.io/otzar-shiurim/</link>
+  <atom:link href="https://avrahamopi.github.io/otzar-shiurim/feeds/y-birkat-yosef.xml" rel="self" type="application/rss+xml"/>
+  <language>he</language>
+  <description>שיעורי ישיבת ברכת יוסף.</description>
+  <itunes:author>אוצר שיעורי הישיבות</itunes:author>
+  <itunes:owner><itunes:name>YOUR NAME</itunes:name><itunes:email>you@example.com</itunes:email></itunes:owner>
+  <itunes:image href="https://avrahamopi.github.io/otzar-shiurim/feeds/cover.jpg"/>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>איפה מדליקים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7107.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7107.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הדלקה בקערת שמן</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7106.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7106.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מספר הנרות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7105.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7105.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ריבוי סעודות בחנוכה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7104.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7104.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות חנוכה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7103.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7103.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקה ד2+ה1- הטוב בדיעבד | למהלך האידאות בישראל | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7101.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7101.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 5- סיפור ההסטוריה | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7100.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7100.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>לימוד תורה בשכר פרק 2</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7099.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7099.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איזהו גיבור הכובש את יצרו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7098.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7098.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסקה ג3+ פסקה ד1- אהבת ה’ בישראל | למהלך האידאות בישראל | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7092.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7092.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 4- ישראל אור לעמים | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7091.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7091.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>רחל אמנו- גדולת הפאדיחה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7090.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7090.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות חנוכה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7086.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7086.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>האם נידה יכולה להתפלל</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7085.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7085.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>לימוד תורה בשכר פרק 1</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7084.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7084.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בעל קרי בתפילה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7083.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7083.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אורות ישראל | פרק ו’ | פסקאות ו חלק 4 וז חלק א</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7082.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7082.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלאכת בונה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6418.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6418.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסיק רישא באיסור דרבנן</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6417.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6417.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דיני מקח טעות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6523.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6523.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבוא למלאכת בונה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6399.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6399.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עשיית פתח בכלים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6433.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6433.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6806.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6806.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5563.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5563.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4970.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4970.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4407.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4407.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3875.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3875.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3737.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3737.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3523.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3523.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/2999.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/2999.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3905.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3905.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3891.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3891.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3844.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3844.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3857.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3857.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5306.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5306.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3477.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3477.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1986.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1986.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1774.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1774.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3717.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3717.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6355.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6355.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3512.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3512.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבית המדרש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5971.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5971.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עין טובה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7077.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7077.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איזהו גיבור הכובש את יצרו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7079.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7079.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 3- מוסלמי+ פנייה לחבר | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7081.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7081.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 3- מוסלמי+ פנייה לחבר | כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7080.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7080.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>"תתן אמת ליעקב" - האמנם??</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7076.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7076.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>לימוד מקרא ותהלים בלילה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7071.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7071.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות בית המרחץ</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7074.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7074.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אורות ישראל | פרק ו’ | פסקה ו’</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7060.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7060.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הדרך אל האושר</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7109.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7109.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>באיזה גובה מדליקים נרות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7108.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7108.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עוגת רצפים וצפחת המים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7136.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7136.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איום ההריגה של איזבל ובריחת אליהו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7135.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7135.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חלוקת הפרקים בתנ"ך</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7134.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7134.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סיום מעמד הכרמל</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7133.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7133.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעמד הר הכרמל</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7132.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7132.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הדרדרות העם במהלך השנים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7131.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7131.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מי באמת החריב את המקדש ?!</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7130.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7130.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המפגש לאחר שנים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7129.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7129.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מי אתה אחאב?!</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7128.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7128.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אחאב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7127.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7127.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>על מה שירים מדברים??</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7126.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7126.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>להחיות מתים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7125.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7125.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המרד הכושל בהיסטוריה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7124.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7124.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איך לומדים תנ’’ך לעומק לאורך ולגובה!</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7123.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7123.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בעשא | רצון ה’ רק מתי שנוח?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7122.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7122.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עמלק חמינאי והקשר בינהם</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7121.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7121.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הסכמים מפוקפקים עם גויים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7120.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7120.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איך באמת לומדים תנך?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7119.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7119.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>היצר הרע בתחפושת</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7118.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7118.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>זמן הדלקת נרות ותפילת ערבית</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7140.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7140.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>העיקר החיצוניות?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7139.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7139.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המדליק בשנתי חצרות וזמן הדלקה לשיטת הרמב"ם</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7138.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7138.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הדלקה בבית הכנסת</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7137.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7137.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת מקץ - הדרך לקרב את השונא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4615.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4615.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סוד השכנוע וסוד ההתיוונות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7142.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7142.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ריחוק מצואה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7065.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7065.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ק"ש מול צואה ברשות אחרת</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7066.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7066.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וארא תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4708.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4708.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת תרומה תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4785.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4785.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת פקודי תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4854.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4854.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת שמיני תשפ"ב - גדולים מעשי צדיקים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4909.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4909.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שבועות תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5022.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5022.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מטרת הצבא ושמירה על מוטיבציה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5195.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5195.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וארא תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5517.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5517.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>התוועדות ר"ח אדר ב’ תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5605.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5605.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>התוועדות ר"ח אדר תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5606.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5606.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>השקפה לגבי פעולת התפילה - חלק ו’</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3541.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3541.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מודה אני</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3549.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3549.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>נטילת ידיים וברכת אשר יצר</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3550.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3550.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ברכת אשר יצר ואלוקי נשמה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3551.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3551.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>כניסה לתפילה וברכות התורה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3552.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3552.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ברכות התורה וברכות השחר</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3553.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3553.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ברכות השחר ופרשת העקידה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3554.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3554.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חשיבות אמירת קורבנות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3555.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3555.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פיטום הקטורת</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3556.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3556.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פיטום הקטורת - המשך</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3557.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3557.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קורבנות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3558.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3558.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קורבנות - המשך</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3559.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3559.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסוקי דזמרא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3560.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3560.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פסוקי דזמרא וברכות קריאת שמע</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3561.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3561.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ברכות קריאת שמע</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3562.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3562.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלחמה פרטית מול מלחמה כללית</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4328.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4328.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת בשלח תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4742.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4742.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>היוצא למלחמה כותב גט - הכלל והפרט</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5117.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5117.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>צניעות- צניעות רוחנית וגשמית | מידות הראיה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6999.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6999.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>רצון - פיתוח הרצון א-ב | מידות הראיה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7000.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7000.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>רצון- ג-ד- ודאות שקיים רצון חופשי | מידות הראיה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7001.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7001.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שני המוקדים בעולם | למהלך האידאות בישראל | הרב אליעזר קשתיאל | 1</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7003.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7003.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תוכחה+ תיקון א-ב -יסוד התוכחה+ כיצד מתקנים | מידות הראיה | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7020.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7020.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 2- הנוצרי| כוזרי- מאמר ראשון | הרב אליעזר קשתיאל</title>
+   <description>הרב אליעזר קשתיאל · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אליעזר קשתיאל</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7068.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7068.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וארא תשע"ט</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3081.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3081.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת מסעי תשע"ט - מסע החיים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3096.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3096.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וארא תשע"ח</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3110.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3110.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת בא תשע"ז</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3141.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3141.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת תולדות תשע"ז</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3148.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3148.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת כי תבוא תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3155.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3155.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וישלח תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3168.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3168.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת יתרו תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3175.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3175.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת צו תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3182.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3182.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת בלק תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3195.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3195.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת בא תשפ"א</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3882.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3882.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת נשא תשפ"א</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4306.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4306.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת תולדות תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4536.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4536.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פורים קטן תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4817.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4817.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ל"ג בעומר תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5004.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5004.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וישלח תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5423.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5423.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - המשך ביאור פרק יד (3)</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4172.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4172.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק טו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4173.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4173.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק טז א - ט</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4185.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4185.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ציצית תכלת</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4273.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4273.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אמר ר’ עקיבא אשריכם ישראל</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4468.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4468.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יום הכיפורים תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4471.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4471.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת משפטים תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4764.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4764.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דברים לזכר הרב יהושע רוזן זצ"ל</title>
+   <description>הרב יהושע רוזן · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>הרב יהושע רוזן</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4841.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4841.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שבועות תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5038.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5038.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וישב תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5475.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5475.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת בלק תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5838.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5838.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>כיבוש רפיח מן התורה מנין?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6346.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6346.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת בא וא’ שבט | חידוש התורה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6879.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6879.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | מצוות: פנימיות או רק חיצוניות?</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6888.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6888.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת משפטים | מחצית השקל</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6894.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6894.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | ראש חודש אדר| מגילת ההסתר</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6899.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6899.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | לקראת חג הפסח | מה נשתנה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6915.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6915.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | נגע הצרעת</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6920.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6920.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | לקראת לג בעומר | סוד הגאולה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6923.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6923.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרבה דוד אמיתי | לקראת לג בעומר | להתבונן בפנימיות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6927.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6927.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת שלח לך | מעלתה של ארץ ישראל -</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6941.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6941.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת חקת | להבדיל בין יום ובין לילה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6949.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6949.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת פנחס | קנאות טוב או רע?</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6957.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6957.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | ימי בין המיצרים | מידת אהרון הכהן</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6962.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6962.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | שיעור לקראת תשעה באב</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6964.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6964.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | חודש אלול | מבוא לישיבה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6977.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6977.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת דברים, שבת חזון- ותחזינה עינינו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/2969.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/2969.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עבודת בין המצרים ותשעה באב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/2995.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/2995.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הווידויים ביום הכיפורים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3036.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3036.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מה עניינו של ראש השנה?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3041.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3041.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעלת מצוות הביכורים- פרשת כי תבוא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3202.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3202.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אשת יפת תואר- פרשת כי תצא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3204.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3204.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מהותו של חג הסוכות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3382.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3382.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דמותו של רבי עקיבא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4982.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4982.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ל"ג בעומר</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4983.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4983.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יום ל’’ג בעומר ודמותו של רשב"י</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4984.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4984.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>"היינו כחולמים" - גאולה עין בעין</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4990.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4990.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שבועות - ר’’ה לפירות האילן</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5010.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5010.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מה עושים בליל שבועות?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5021.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5021.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>לתת לאדם לבחור</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6953.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6953.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תרבות השפע</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6958.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6958.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>לחיות את המסע</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6959.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6959.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>את אשר יאהב ה יוכיח</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6963.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6963.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>להפסיק לחפש משמעות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6966.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6966.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעלת האנוכיות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7045.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7045.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>לצאת מהעיוורון</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7064.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7064.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הגישה ללימוד התורה - הרב יהושע צוקרמן</title>
+   <description>הרב יהושע צוקרמן · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>הרב יהושע צוקרמן</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3223.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3223.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סוכתו של יונה, הקשר בין יונה לחג הסוכות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3381.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3381.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור לזכרם של הרב יהושע צוקרמן והרב אברהם דב אוירבך - הרב אברהם שילר</title>
+   <description>הרב יהושע צוקרמן · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>הרב יהושע צוקרמן</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4408.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4408.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בירור אורך האמה - הרב אלקנה ליאור</title>
+   <description>הרב אלקנה ליאור · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב אלקנה ליאור</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5208.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5208.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב שמואל אליהו - לא לחשוב על עצמנו - יום פטירת רחל אמנו</title>
+   <description>הרב שמואל אליהו · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>הרב שמואל אליהו</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5354.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5354.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דב ליאור - ביטול חמץ ומכירתו</title>
+   <description>הרב דב ליאור · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דב ליאור</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5679.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5679.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>האם היהדות מכירה בזמן פנוי, ומה היחס לצפייה בספורט?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4712.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4712.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חשיבות האמנות והמוזיקה, וכיצד ישי ריבו משפיע על הדתל"שים?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4743.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4743.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תרבות מגויסת או יצירה חופשית? ומה היחס להופעות סוחפות?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4751.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4751.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סרטים, ריאליטי ורשתות חברתיות - מה אנחנו מחפשים שם?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4787.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4787.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איך ליהנות מהחיים?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4803.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4803.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איך נשמור על איזון בחיים? עקרונות מנחים לשליטה עצמית</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4821.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4821.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויקהל תשפ"ב - מה הסטודנט החילוני שאל על השבת?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4843.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4843.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ביטחון VS השתדלות - אם הפרנסה משמים אז למה לעבוד?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4846.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4846.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>השתדלות וביטחון - תשתדל יותר תרוויח יותר, או שהכל ’מכתוב’?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4859.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4859.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>להיות רגוע ולהרפות - האם אתה באמת בוטח בה’?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4882.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4882.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חיי שפע ומותרות - טוב או רע? ומדוע החינם עולה לנו ביוקר?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4910.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4910.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מי לא אוהב כסף?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4925.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4925.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מדוע גם מיליונרים לא מפסיקים לעבוד? ולמה יש עוני בעולם?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4940.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4940.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קריסת מערכות ואובדן ריבונות - מה עובר על מדינת ישראל?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5006.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5006.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת פנחס תשפ"ב - האם יש קנאות טובה? ואיך רודפים שלום?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5139.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5139.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מה המענה למצוקתו של המין האנושי? והיכן נמצא גן עדן?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5234.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5234.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>טהרת השבים מהקרב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6160.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6160.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>השפעת הקרבה לארץ עלינו ועל הברכות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6176.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6176.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>’והנשיאים הביאו’ - מהם תכונות המנהיג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6261.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6261.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת כי תשא תשפ"א</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4050.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4050.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וישלח תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4655.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4655.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת קרח תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5091.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5091.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת חיי שרה תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5374.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5374.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת קרח תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5795.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5795.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת כי תצא תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5945.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5945.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>כניסה לעבודת המשכן ע"י עבודה מיוחדת</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5627.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5627.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קידוש ה’ וחילול ה’</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5748.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5748.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שייכות ישראל לה’</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5749.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5749.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חניית עם ישראל במדבר</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5750.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5750.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסע עמ"י במדבר וקורותיו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5791.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5791.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בירור חטא המרגלים ותיקונו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5792.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5792.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הקדמה ללימוד הלכות בית הבחירה וקורבנות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6398.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6398.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות בית הבחירה - 1</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6400.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6400.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות בית הבחירה - 2</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6401.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6401.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות בית הבחירה - 3</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6427.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6427.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות בית הבחירה - 4</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6428.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6428.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות בית הבחירה - 5</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6434.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6434.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות בית הבחירה - 6</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6446.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6446.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>כיצד ניתן לגזול סוכה?!</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3052.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3052.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת שמות תשע"ז</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3143.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3143.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת וירא תשע"ז</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3150.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3150.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת חיי-שרה תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3165.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3165.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת שמות תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3171.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3171.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת תצווה תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3178.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3178.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת מטות תשע"ו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3197.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3197.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויחי תשפ"א</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3794.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3794.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת במדבר תשפ"א</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4214.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4214.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויחי תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4654.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4654.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת בלק תשפ"ב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5109.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5109.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת יתרו תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5572.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5572.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יום ירושלים תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5736.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5736.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת כי תבוא תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5946.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5946.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המקומות להקל בקטניות בדורנו</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5658.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5658.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>החיבור בין פורים לפסח</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5659.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5659.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת חוקת תשפ"ג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5809.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5809.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סוגיות הלכתיות בצבא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5820.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5820.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הצורך בסיכת בייניש</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5825.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5825.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>השימוש בחשמל בשבת- בוקר עיון בסוגיית חשמל בשבת</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5865.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5865.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הסכנות שבעזיבת הישיבה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5905.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5905.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יום כיפור תשפ"ד</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5996.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5996.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יסודות באיסור והיתר</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6144.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6144.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יסודות באיסור והיתר 2</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6155.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6155.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שימוש בצונן בכלים, מגע יבש ללא רוטב ודין כיריים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6310.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6310.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>טעם שני</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6311.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6311.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>טעם שני ודין חריף</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6312.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6312.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דין חריף</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6313.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6313.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דין חריף</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6314.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6314.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דין תנור ומיקרוגל</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6315.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6315.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הכשרת כלים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6316.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6316.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דיני המתנה בין בשר לחלב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6317.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6317.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המאבק מול יוון ושורשו הנעלם</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1934.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1934.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עומק חביבות מצוות הדלקת נרות חנוכה לפי הרמב"ם</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1971.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1971.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הנפרד מחברו אל ייפרד אלא בדבר הלכה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/2229.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/2229.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יש לנו חלק באלוקי ישראל</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7148.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7148.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איפה מדליקים בהדלקת נרות משותפת? | הרב נתניאל חייט</title>
+   <description>הרב נתניאל חייט · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב נתניאל חייט</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7147.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7147.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מה הופך את מצוות נר חנוכה ל’מעל ההלכה הרגילה’? | הרב יגאל קמינצקי</title>
+   <description>הרב יגאל קמינצקי · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>הרב יגאל קמינצקי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7146.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7146.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תגובת דוד למות אבשלום</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5760.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5760.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איחוד העם לאחר מרד אבשלום</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5766.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5766.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הגעת שמעי ציבא ומפיבושת אל דוד בדרכו לחזור אל המלוכה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5778.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5778.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הגבעונים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5847.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5847.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרעב על הרג הגבעונים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5875.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5875.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרעב בארץ וקבורת שאול ויהונתן</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5924.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5924.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שירת דוד</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5954.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5954.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלחמות דוד בפלישתים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5955.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5955.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סוף שירת דוד ותחילת דבריו האחרונים</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6008.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6008.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סקירה כללית על ספר יחזקאל</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3527.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3527.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>כינויי יחזקאל, תחילת מעשה מרכבה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3528.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3528.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יחזקאל פרק א’</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3529.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3529.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פירוט מעשה מרכבה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3530.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3530.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>יחזקאל פרק ב’ - התגלות ה’ לנביאים ונבואות הקדשה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3531.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3531.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק יב (המשך)</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3824.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3824.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק יג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3870.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3870.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - המשך ביאור פרק יג</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3951.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3951.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק יד</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3996.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3996.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - המשך ביאור פרק יד</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4017.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4017.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>למה נכתבה מגילת רות?</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5013.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5013.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>גיור רות המואביה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5018.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5018.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מגילת איכה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5889.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5889.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק ד</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3310.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3310.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק ה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3543.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3543.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק ו- העצלות והלימוד מהנמלה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3578.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3578.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק ז</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3600.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3600.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק ח</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3664.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3664.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק ח</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3673.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3673.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק י</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3699.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3699.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק יא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3718.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3718.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק יב</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3787.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3787.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משלי - ביאור פרק יא המשך</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3798.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3798.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איכות הדיינים בדיני ממונות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · הלכה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1844.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1844.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אחרי רבים להטות</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1846.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1846.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חזקת ממון</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1847.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1847.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>נטילת רשות מריש גלותא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1850.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1850.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המחייב בפשרה ביד או הקניין</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1851.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1851.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פלגינן דיבורא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1852.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1852.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ייהרג ובל יעבור</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/1853.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/1853.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הייאוש והאבידה</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3314.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3314.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מיגו להוציא</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/3847.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/3847.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>היזק ראיה - שיעור כללי</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4529.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4529.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חזקת תשמישין - שיעור כללי</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4791.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4791.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בני חצר, מבוי ועיר - שיעור כללי</title>
+   <description>רבני הישיבה · ישיבת ברכת יוסף · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/4829.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/4829.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

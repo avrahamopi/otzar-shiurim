@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>הרב דוד טורנר · אוצר שיעורי הישיבות</title>
+  <link>https://avrahamopi.github.io/otzar-shiurim/</link>
+  <atom:link href="https://avrahamopi.github.io/otzar-shiurim/feeds/rav-30fd4b5a.xml" rel="self" type="application/rss+xml"/>
+  <language>he</language>
+  <description>שיעורי הרב דוד טורנר.</description>
+  <itunes:author>אוצר שיעורי הישיבות</itunes:author>
+  <itunes:owner><itunes:name>YOUR NAME</itunes:name><itunes:email>you@example.com</itunes:email></itunes:owner>
+  <itunes:image href="https://avrahamopi.github.io/otzar-shiurim/feeds/cover.jpg"/>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>פורים מעל השכל | הרב דוד טורנר | שיעור הכנה לפורים</title>
+   <description>הרב דוד טורנר · ישיבת רמת גן · מועדים</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/70228738/episode_70228738.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/70228738/episode_70228738.mp3</guid>
+   <pubDate>Mon, 23 Feb 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד טורנר | עניין התקיעות בראש השנה</title>
+   <description>הרב דוד טורנר · ישיבת אבינועם · מועדים</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/7028.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/7028.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבנה אורות הקודש והקדמה לטהרת מידות הנפש | הרב דוד טורנר |אורות הקודש ג’ טהרת מידות הנפש| 1</title>
+   <description>הרב דוד טורנר · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6830.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6830.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>היחס בין זיכוך המידות לתיקון המוסר פס’ א-ב| הרב דוד טורנר |אורות הקודש ג’ טהרת מידות הנפש| 2</title>
+   <description>הרב דוד טורנר · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6834.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6834.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בין חכמת התורה למדע פס’ ג| הרב דוד טורנר |אורות הקודש ג’ טהרת מידות הנפש| 3</title>
+   <description>הרב דוד טורנר · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6840.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6840.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המאבק בין הטוב לרע בנפש האדם פסקה ד הרב דוד טורנר |אורות הקודש ג’ טהרת מידות הנפש| 4</title>
+   <description>הרב דוד טורנר · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6842.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6842.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המאבק בין הטוב לרע בנפש האדם פסקה ד הרב דוד טורנר |אורות הקודש ג’ טהרת מידות הנפש| 4</title>
+   <description>הרב דוד טורנר · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6859.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6859.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 7- ניתוח בתוך הנפש הבהמית פסקה ו הרב דוד טורנר |אורות הקודש ג’ טהרת מידות הנפש| 7</title>
+   <description>הרב דוד טורנר · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6861.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6861.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>למה נפש בהמית קודמת לנפש אלוקית- המשך פסקה ה הרב דוד טורנר |אורות הקודש ג’ טהרת מידות הנפש| 6 - ישיב</title>
+   <description>הרב דוד טורנר · ישיבת ברכת יוסף · מוסר</description>
+   <itunes:author>הרב דוד טורנר</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6862.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6862.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

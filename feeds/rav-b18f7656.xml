@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>הרב דוד אמיתי · אוצר שיעורי הישיבות</title>
+  <link>https://avrahamopi.github.io/otzar-shiurim/</link>
+  <atom:link href="https://avrahamopi.github.io/otzar-shiurim/feeds/rav-b18f7656.xml" rel="self" type="application/rss+xml"/>
+  <language>he</language>
+  <description>שיעורי הרב דוד אמיתי.</description>
+  <itunes:author>אוצר שיעורי הישיבות</itunes:author>
+  <itunes:owner><itunes:name>YOUR NAME</itunes:name><itunes:email>you@example.com</itunes:email></itunes:owner>
+  <itunes:image href="https://avrahamopi.github.io/otzar-shiurim/feeds/cover.jpg"/>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>הרב דוד אמיתי | פרשת שמות | חנוך לנער</title>
+   <description>הרב דוד אמיתי · ישיבת אבינועם · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6867.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6867.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי - היציאה לחיים אחרי הישיבה</title>
+   <description>הרב דוד אמיתי · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6936.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6936.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת בא וא’ שבט | חידוש התורה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6879.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6879.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | מצוות: פנימיות או רק חיצוניות?</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6888.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6888.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת משפטים | מחצית השקל</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6894.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6894.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | ראש חודש אדר| מגילת ההסתר</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6899.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6899.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | לקראת חג הפסח | מה נשתנה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6915.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6915.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | נגע הצרעת</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6920.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6920.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | לקראת לג בעומר | סוד הגאולה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6923.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6923.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת שלח לך | מעלתה של ארץ ישראל -</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6941.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6941.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת חקת | להבדיל בין יום ובין לילה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6949.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6949.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | פרשת פנחס | קנאות טוב או רע?</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · פרשת השבוע</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6957.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6957.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | ימי בין המיצרים | מידת אהרון הכהן</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6962.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6962.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | שיעור לקראת תשעה באב</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6964.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6964.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב דוד אמיתי | חודש אלול | מבוא לישיבה</title>
+   <description>הרב דוד אמיתי · ישיבת ברכת יוסף · מועדים</description>
+   <itunes:author>הרב דוד אמיתי</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/6977.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/6977.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
