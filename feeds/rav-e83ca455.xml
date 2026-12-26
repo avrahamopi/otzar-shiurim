@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>הרב מרדכי שטרנברג · אוצר שיעורי הישיבות</title>
+  <link>https://avrahamopi.github.io/otzar-shiurim/</link>
+  <atom:link href="https://avrahamopi.github.io/otzar-shiurim/feeds/rav-e83ca455.xml" rel="self" type="application/rss+xml"/>
+  <language>he</language>
+  <description>שיעורי הרב מרדכי שטרנברג.</description>
+  <itunes:author>אוצר שיעורי הישיבות</itunes:author>
+  <itunes:owner><itunes:name>YOUR NAME</itunes:name><itunes:email>you@example.com</itunes:email></itunes:owner>
+  <itunes:image href="https://avrahamopi.github.io/otzar-shiurim/feeds/cover.jpg"/>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>דברי הספד על הרב מרדכי שטרנברג זצ"ל | הרב גדעון מושקוביץ'</title>
+   <description>הרב מרדכי שטרנברג · ישיבת שדרות – אפיקי דעת · אמונה ומחשבה
+וידאו: https://www.youtube.com/watch?v=lLGlbg1dWpc</description>
+   <itunes:author>הרב מרדכי שטרנברג</itunes:author>
+   <enclosure url="https://sderot.org/wp-content/uploads/2026/08/lLGlbg1dWpc.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://sderot.org/wp-content/uploads/2026/08/lLGlbg1dWpc.mp3</guid>
+   <pubDate>Sun, 11 Dec 2022 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דברי זיכרון על הרב מרדכי שטרנברג זצ"ל</title>
+   <description>הרב מרדכי שטרנברג · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב מרדכי שטרנברג</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5434.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5434.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דברי זיכרון על הרב מרדכי שטרנברג זצ"ל</title>
+   <description>הרב מרדכי שטרנברג · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב מרדכי שטרנברג</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5432.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5432.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דברי זיכרון על הרב מרדכי שטרנברג זצ’’ל</title>
+   <description>הרב מרדכי שטרנברג · ישיבת אבינועם · אמונה ומחשבה</description>
+   <itunes:author>הרב מרדכי שטרנברג</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5420.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5420.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דברים על הרב מרדכי שטרנברג זצ"ל</title>
+   <description>הרב מרדכי שטרנברג · ישיבת ברכת יוסף · אמונה ומחשבה</description>
+   <itunes:author>הרב מרדכי שטרנברג</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5429.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5429.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

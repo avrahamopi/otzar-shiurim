@@ -1,0 +1,2716 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>אוצר שיעורי הישיבות</title>
+  <link>https://avrahamopi.github.io/otzar-shiurim/</link>
+  <atom:link href="https://avrahamopi.github.io/otzar-shiurim/feeds/all.xml" rel="self" type="application/rss+xml"/>
+  <language>he</language>
+  <description>שיעורי תורה מכל ישיבות ההסדר, במקום אחד: גמרא, הלכה, פרשת השבוע, אמונה ומוסר. בהסכמת הישיבות.</description>
+  <itunes:author>אוצר שיעורי הישיבות</itunes:author>
+  <itunes:owner><itunes:name>YOUR NAME</itunes:name><itunes:email>you@example.com</itunes:email></itunes:owner>
+  <itunes:image href="https://avrahamopi.github.io/otzar-shiurim/feeds/cover.jpg"/>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>Talking Machshava | 10 | Father and King: Love and Awe of God</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/10_talking-machshava-rebick-reweber_5787.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/10_talking-machshava-rebick-reweber_5787.mp3?dest-id=12657</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק כ"ג | משא צור | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/132136655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F6935f056-c2de-70e4-ce63-51b28dd81111.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/132136655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F6935f056-c2de-70e4-ce63-51b28dd81111.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק כ"ב | משא גיא חיזיון | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/132136654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F2bd333c6-6e6e-22d4-80ae-186b1c8a147f.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/132136654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F2bd333c6-6e6e-22d4-80ae-186b1c8a147f.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת תמורה דף ה'</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/03b13e4b-c7e2-4cf5-8063-52a8c5438833.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/03b13e4b-c7e2-4cf5-8063-52a8c5438833.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סדרה 2 שיעור 12 – מעשרות - עונת המעשרות וגורנן למעשרות</title>
+   <description>רבני הישיבה · ישיבת תקוע · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/d6a78740-34ba-439a-aa05-34e269e3e015.mp3?source=rss&amp;ext=asset.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/d6a78740-34ba-439a-aa05-34e269e3e015.mp3?source=rss&amp;ext=asset.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות קריאת התורה חלק שישי</title>
+   <description>הרב שמואל אריאל · ישיבת ירוחם · הלכה</description>
+   <itunes:author>הרב שמואל אריאל</itunes:author>
+   <enclosure url="https://anchor.fm/s/fb9137b8/podcast/play/132196423/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F440499650-44100-2-93ea9e3989833.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fb9137b8/podcast/play/132196423/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F440499650-44100-2-93ea9e3989833.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>והשיב לב אבות על בנים ולב בנים על אבותם | מאמר הדור | הרב יהושוע וידר</title>
+   <description>הרב יהושע וידר · ישיבת נצר מטעי · אמונה ומחשבה</description>
+   <itunes:author>הרב יהושע וידר</itunes:author>
+   <enclosure url="https://media.transistor.fm/f3c9848b/97a0bcc9.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/f3c9848b/97a0bcc9.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3180</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שפת אמת על הפרשה | פרשת ויחי | הרב יהושוע וידר</title>
+   <description>הרב יהושע וידר · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב יהושע וידר</itunes:author>
+   <enclosure url="https://media.transistor.fm/ea355111/158d0b79.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/ea355111/158d0b79.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בן פורת יוסף | פרשת ויחי | מו"ר הרב ציון טוויל</title>
+   <description>הרב ציון טוויל · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב ציון טוויל</itunes:author>
+   <enclosure url="https://media.transistor.fm/1e74c506/3db2099b.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/1e74c506/3db2099b.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3060</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בן פורת יוסף | פרשת ויחי | מו"ר הרב ציון טוויל</title>
+   <description>הרב ציון טוויל · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב ציון טוויל</itunes:author>
+   <enclosure url="https://media.transistor.fm/033f933f/b4709b85.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/033f933f/b4709b85.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3060</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שפת אמת על הפרשה | פרשת ויחי | הרב יהושוע וידר</title>
+   <description>הרב יהושע וידר · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב יהושע וידר</itunes:author>
+   <enclosure url="https://media.transistor.fm/df97d762/f17842e6.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/df97d762/f17842e6.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Erev Shabbat Program | Vayechi | The Life and Death of Yaacov Avinu</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/ErevShabbatProgram5787_10_Vayechi_REBick.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/ErevShabbatProgram5787_10_Vayechi_REBick.mp3?dest-id=12657</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1980</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חידוש מהגוש | ייחודיותם של מנשה ואפרים | פרשת ויחי | תשפ"ז | הרב יעקב מדן והרב אמנון בזק</title>
+   <description>הרב יעקב מדן · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב יעקב מדן</itunes:author>
+   <enclosure url="https://anchor.fm/s/f93023e4/podcast/play/132122511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440399275-44100-2-57efd29cc9042.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f93023e4/podcast/play/132122511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440399275-44100-2-57efd29cc9042.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק כ"א | משאות מדבר ים, דומה ובערב | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/132019803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F5e98139e-2a40-10b7-85d9-e39d4ae7e9cd.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/132019803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F5e98139e-2a40-10b7-85d9-e39d4ae7e9cd.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק כ' | בשנת בוא תרתן אשדודה | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131924471/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F41ead937-8ebf-648d-3429-f3f20294cc53.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131924471/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F41ead937-8ebf-648d-3429-f3f20294cc53.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עיון בפרשת ויחי | אצילותו של יוסף ביחסי יוסף והאחים | הרב משה ליכטנשטיין</title>
+   <description>הרב משה ליכטנשטיין · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב משה ליכטנשטיין</itunes:author>
+   <enclosure url="https://anchor.fm/s/10d9b0330/podcast/play/132122664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440399703-44100-2-8c34fef8983e3.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/10d9b0330/podcast/play/132122664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440399703-44100-2-8c34fef8983e3.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2400</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרק אחרון! קריאות ספרותיות בפרשה | "אל נא תקברני במצרים" | אפיזודה שולית | ויחי | פרופ' יונתן גרוסמן</title>
+   <description>פרופ' יונתן גרוסמן · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>פרופ' יונתן גרוסמן</itunes:author>
+   <enclosure url="https://anchor.fm/s/11893434c/podcast/play/132122693/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440399673-44100-2-3608bf98d9be78.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11893434c/podcast/play/132122693/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440399673-44100-2-3608bf98d9be78.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משיכות חכמה | צדיק יסוד עולם | ויחי | הרב שלמה ברין</title>
+   <description>הרב שלמה ברין · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב שלמה ברין</itunes:author>
+   <enclosure url="https://anchor.fm/s/118e8c3f8/podcast/play/132122682/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440399646-44100-2-79f337ec97965.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/118e8c3f8/podcast/play/132122682/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440399646-44100-2-79f337ec97965.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קריאות ספרותיות בפרשת השבוע | ויחי | "אל נא תקברני במצרים" | אפיזודה שולית</title>
+   <description>רבני הישיבה · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/12_kriot-sifrutiot-beparashat-hashavua_Vayechi_5787_ygrossman.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/12_kriot-sifrutiot-beparashat-hashavua_Vayechi_5787_ygrossman.mp3?dest-id=410397</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת תמורה דף ד</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/90d5134a-f968-40ac-8b3d-4aeab833aa62/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/90d5134a-f968-40ac-8b3d-4aeab833aa62/stream.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>960</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>נתיב הדין 1 – שמחה לצדיק עשות משפט | פרק א</title>
+   <description>הרב יונתן רוזין · ישיבת ברכת משה מעלה אדומים · הלכה</description>
+   <itunes:author>הרב יונתן רוזין</itunes:author>
+   <enclosure url="https://audio3.redcircle.com/episodes/5aab2f27-7428-4034-830c-2fbc99ba2d70/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio3.redcircle.com/episodes/5aab2f27-7428-4034-830c-2fbc99ba2d70/stream.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2580</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת תמורה דף ד'</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/a29421a5-0cf0-4947-b5f9-cdebc918400b.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/a29421a5-0cf0-4947-b5f9-cdebc918400b.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1860</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויחי - אסרי לגפן עירה</title>
+   <description>רבני הישיבה · ישיבת תקוע · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/9716fa5e-4fda-4f42-8aa7-e83db8b652ab.mp3?source=rss&amp;ext=asset.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/9716fa5e-4fda-4f42-8aa7-e83db8b652ab.mp3?source=rss&amp;ext=asset.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>4500</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות כשרות א' | צורבא מרבנן - רי | הרב בן ציון אלגאזי</title>
+   <description>הרב בן ציון · ישיבת רמת גן · הלכה</description>
+   <itunes:author>הרב בן ציון</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77230037/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77230037/lesson.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1680</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איך הופכים למקור של שפע? | שפת אמת לפרשת ויחי תרל''ב | הרב יהושע שפירא</title>
+   <description>הרב יהושע שפירא · ישיבת רמת גן · פרשת השבוע</description>
+   <itunes:author>הרב יהושע שפירא</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77229999/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77229999/lesson.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1860</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויחי - מעבר מספר של יחידים לספר של העם</title>
+   <description>הרב מנשה וינר · ישיבת מעלות יעקב הרצוג · פרשת השבוע</description>
+   <itunes:author>הרב מנשה וינר</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-haara/audio/yesmalot-yt-BmvmA2--N34.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-haara/audio/yesmalot-yt-BmvmA2--N34.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>120</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויחי - שמעון ולוי אחים</title>
+   <description>הרב שמואל גלייזר · ישיבת ירוחם · אמונה ומחשבה</description>
+   <itunes:author>הרב שמואל גלייזר</itunes:author>
+   <enclosure url="https://anchor.fm/s/fd4bf390/podcast/play/132138086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440423215-44100-2-09e3a190c0b4c8.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fd4bf390/podcast/play/132138086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440423215-44100-2-09e3a190c0b4c8.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2880</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויחי - עומק פשוטו של מקרא</title>
+   <description>הרב מנשה וינר · ישיבת מעלות יעקב הרצוג · פרשת השבוע</description>
+   <itunes:author>הרב מנשה וינר</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-iyunim-parasha/audio/yesmalot-a14438fe00c2660f.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-iyunim-parasha/audio/yesmalot-a14438fe00c2660f.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2880</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הכפירה נועדה לגרום לתיקון המצב החסר | הרב יחזקאל קופלד</title>
+   <description>הרב יחזקאל קופלד · ישיבת מרכז תורני נוף הגליל · אמונה ומחשבה</description>
+   <itunes:author>הרב יחזקאל קופלד</itunes:author>
+   <enclosure url="https://anchor.fm/s/f84b08b8/podcast/play/132138651/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F44f5775b-c1e6-db87-0606-def3f6df56dc.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f84b08b8/podcast/play/132138651/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F44f5775b-c1e6-db87-0606-def3f6df56dc.m4a</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הסתירות שיש (כביכול) בחז"ל ליחס לרשעים | הרב דני סגליס</title>
+   <description>הרב דני סגליס · ישיבת מרכז תורני נוף הגליל · אמונה ומחשבה</description>
+   <itunes:author>הרב דני סגליס</itunes:author>
+   <enclosure url="https://anchor.fm/s/f8efbd90/podcast/play/132140456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Feb9eac16-31db-a317-c250-2a6296303299.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f8efbd90/podcast/play/132140456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Feb9eac16-31db-a317-c250-2a6296303299.m4a</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מיהו משיח בן יוסף וכיצד ניתן להצילו? | הרב דני סגליס</title>
+   <description>הרב דני סגליס · ישיבת מרכז תורני נוף הגליל · אמונה ומחשבה</description>
+   <itunes:author>הרב דני סגליס</itunes:author>
+   <enclosure url="https://anchor.fm/s/f8efbd90/podcast/play/132139996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fb6d7cf27-3635-1a1d-4d45-e06ed174c172.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f8efbd90/podcast/play/132139996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fb6d7cf27-3635-1a1d-4d45-e06ed174c172.m4a</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>4020</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבחן ההלל וההודאה | הרב דני סגליס</title>
+   <description>הרב דני סגליס · ישיבת מרכז תורני נוף הגליל · אמונה ומחשבה</description>
+   <itunes:author>הרב דני סגליס</itunes:author>
+   <enclosure url="https://anchor.fm/s/f8efbd90/podcast/play/132139272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F8ac52697-8c13-f967-32b7-62da98abdd64.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f8efbd90/podcast/play/132139272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F8ac52697-8c13-f967-32b7-62da98abdd64.m4a</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים ר"ס - רס"ב | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/132151767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440439588-44100-2-592bdec54165d.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/132151767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440439588-44100-2-592bdec54165d.m4a</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הקדמה לסימן רס"א - בין השמשות ומחלוקת רבנו תם והגאונים | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/132151718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440439520-44100-2-4f23111d17827.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/132151718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440439520-44100-2-4f23111d17827.m4a</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים ר"ס - רס"ב | תוספת שבת | הרב אמיתי בר תקוה</title>
+   <description>הרב אמיתי בר תקווה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אמיתי בר תקווה</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/132158443/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F448de822-6fcc-9f9c-73c0-778c30d8c2d7.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/132158443/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F448de822-6fcc-9f9c-73c0-778c30d8c2d7.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רס"ג | נרות שבת | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/132095331/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F1d904384-6fe5-7969-7d43-237fb4498651.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/132095331/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F1d904384-6fe5-7969-7d43-237fb4498651.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>240</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אל נא נאחר את המועד</title>
+   <description>הרב יהושע ויצמן · ישיבת מעלות יעקב הרצוג · אמונה ומחשבה</description>
+   <itunes:author>הרב יהושע ויצמן</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-musar/audio/yesmalot-5c0d80247a866ff3.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-musar/audio/yesmalot-5c0d80247a866ff3.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אלי שיינפלד - רב קהילת 'נווה הגבעה' בגבעת זאב | מבעד לטיפות: תובנות חינוכיות על הגשמים</title>
+   <description>הרב אלי שיינפלד · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב אלי שיינפלד</itunes:author>
+   <enclosure url="https://media.transistor.fm/eb4ae2c0/4c1bc063.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/eb4ae2c0/4c1bc063.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב יצחק לוי | אמירה לגוי בשבת - הקדמה (חלק ב)</title>
+   <description>הרב יצחק לוי · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב יצחק לוי</itunes:author>
+   <enclosure url="https://media.transistor.fm/3a018616/4aa3941c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/3a018616/4aa3941c.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ט | משא מצרים | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131893140/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fbc3999a7-1ebf-c1d2-e060-5a779fa52371.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131893140/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fbc3999a7-1ebf-c1d2-e060-5a779fa52371.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ח | הנבואה לארץ כוש | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131893112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fc362f84b-d5af-d889-4cfa-38ddc1438bf1.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131893112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fc362f84b-d5af-d889-4cfa-38ddc1438bf1.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלידה עד שיבה | 11 | החובה ללמד בנו אומנות</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/11_mi-leida-ad-seiva_5787_rjyeselsohn.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/11_mi-leida-ad-seiva_5787_rjyeselsohn.mp3?dest-id=410397</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2220</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת תמורה דף ג</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/5e3b9ac2-5190-4123-a4a4-dfdbbe739768/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/5e3b9ac2-5190-4123-a4a4-dfdbbe739768/stream.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב יעקב וולף | ויחי תשפ"ז</title>
+   <description>הרב יעקב וולף · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב יעקב וולף</itunes:author>
+   <enclosure url="https://media.transistor.fm/9b779d12/46899d6e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/9b779d12/46899d6e.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Rabbi Shlomo Friedman | Vayechi 5787</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/3dbc926b/6675cbca.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/3dbc926b/6675cbca.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת תמורה דף ג'</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/60289c57-d594-49bf-9d19-05e0727ed87f.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/60289c57-d594-49bf-9d19-05e0727ed87f.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שו"ת אהלי יעקב | הלכות מילה בשבת | מו"ר הרב יעקב אריאל שליט"א</title>
+   <description>הרב יעקב אריאל · ישיבת רמת גן · הלכה</description>
+   <itunes:author>הרב יעקב אריאל</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77097381/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77097381/lesson.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3840</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mind of a Monotheist | 12 | Vayechi | Real Estate</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/MOAM_ParashatHashavua5787_12__Vayechi_RDDebow.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/MOAM_ParashatHashavua5787_12__Vayechi_RDDebow.mp3?dest-id=12657</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1620</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב יצחק דעי | ויחי תשפ"ז</title>
+   <description>הרב יצחק דעי · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב יצחק דעי</itunes:author>
+   <enclosure url="https://media.transistor.fm/53c5be04/9c464b78.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/53c5be04/9c464b78.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mesilas Yesharim #40 (Perek 5 - Laziness)</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/24d5db5d/b304c09d.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/24d5db5d/b304c09d.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1560</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mesilas Yesharim #39 (Perek 5 - 3 things that hold a person back)</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/948eb74d/88ea6ad2.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/948eb74d/88ea6ad2.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1440</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אהרן פרידמן - ראש הישיבה | שרטוט בתפילין ומזוזות כדרך להבנת משמעותם | מסכת גיטין</title>
+   <description>הרב אהרן פרידמן · ישיבת כרם ביבנה · גמרא</description>
+   <itunes:author>הרב אהרן פרידמן</itunes:author>
+   <enclosure url="https://media.transistor.fm/b49d5da6/5232f658.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/b49d5da6/5232f658.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ה' - כל מילתא דאנר רחמנא לא תעביד - אי עביד מהני ולא מהני (חלק ראשון)</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5a80/podcast/play/132095225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F4b915d0f-2deb-bd8f-660c-a76e716b72c9.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5a80/podcast/play/132095225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F4b915d0f-2deb-bd8f-660c-a76e716b72c9.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ד' - לאו שאין בו מעשה ולאו הניתק לעשה בתמורה \ איסור הזכרת שם שמיים לבטלה</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5a80/podcast/play/132065730/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F6573a884-1953-54b1-0655-080427f08701.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5a80/podcast/play/132065730/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F6573a884-1953-54b1-0655-080427f08701.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2580</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בין ישראל לעמים | 11 | גר תושב (ג)</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/11_bein-yisrael-laamim_5787_rnbuchs.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/11_bein-yisrael-laamim_5787_rnbuchs.mp3?dest-id=410397</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2400</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>העיגול | מעשה מחיגר - פרק ט | הרב איתמר אלדר</title>
+   <description>הרב איתמר אלדר · ישיבת אורות שאול · אמונה ומחשבה</description>
+   <itunes:author>הרב איתמר אלדר</itunes:author>
+   <enclosure url="https://anchor.fm/s/11284368c/podcast/play/131994721/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440221523-44100-2-916d544bd4369.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11284368c/podcast/play/131994721/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440221523-44100-2-916d544bd4369.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויחי: גלות לשון גילוי | שפת אמת</title>
+   <description>הרב חיים וולפסון · ישיבת ירוחם · חסידות וקבלה</description>
+   <itunes:author>הרב חיים וולפסון</itunes:author>
+   <enclosure url="https://anchor.fm/s/fd3ea0a0/podcast/play/132048463/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440294827-44100-2-39e49c6f8236c8.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fd3ea0a0/podcast/play/132048463/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440294827-44100-2-39e49c6f8236c8.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>840</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>רנ"ז - רנ"ט | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/132095279/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440361283-44100-2-e6fac34bde9d68.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/132095279/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440361283-44100-2-e6fac34bde9d68.m4a</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רנ"ז - רנ"ט | הטמנה | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/132095375/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F719e1cbe-0b67-2471-0ad9-af52219ba623.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/132095375/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F719e1cbe-0b67-2471-0ad9-af52219ba623.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ביחס להקמת הממשלה החדשה | הרב דני סגליס</title>
+   <description>הרב דני סגליס · ישיבת מרכז תורני נוף הגליל · אמונה ומחשבה</description>
+   <itunes:author>הרב דני סגליס</itunes:author>
+   <enclosure url="https://anchor.fm/s/f8efbd90/podcast/play/132077547/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F964903d1-70d8-1ec3-7b29-775ebe57d90c.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f8efbd90/podcast/play/132077547/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F964903d1-70d8-1ec3-7b29-775ebe57d90c.m4a</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שמואל ב פרק ה (חלק 2)</title>
+   <description>הרב אהרן פרידמן · ישיבת כרם ביבנה · תנ"ך</description>
+   <itunes:author>הרב אהרן פרידמן</itunes:author>
+   <enclosure url="https://media.transistor.fm/c5d58e2f/eb8a2eee.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/c5d58e2f/eb8a2eee.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2880</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת תמורה דף ב</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/3af0e89a-4aa3-42f5-be11-1131d298d952/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/3af0e89a-4aa3-42f5-be11-1131d298d952/stream.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת תמורה דף ב'</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/ae2faa50-f40f-4539-9a86-35d2a338e7af.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/ae2faa50-f40f-4539-9a86-35d2a338e7af.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1560</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>איך מרפאים מחלוקת? | פרשת ויחי הגות וערכים | הרב תמיר גרנות</title>
+   <description>הרב תמיר גרנות · ישיבת אורות שאול · פרשת השבוע</description>
+   <itunes:author>הרב תמיר גרנות</itunes:author>
+   <enclosure url="https://anchor.fm/s/f9079af0/podcast/play/131919388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440115473-44100-2-6b8beca102f108.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f9079af0/podcast/play/131919388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440115473-44100-2-6b8beca102f108.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1320</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>למה היא כל כך כועסת?</title>
+   <description>הרב מאיר בזק · ישיבת מעלות יעקב הרצוג · אמונה ומחשבה</description>
+   <itunes:author>הרב מאיר בזק</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-etzot/audio/yesmalot-yt-u1raWhOYuX0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-etzot/audio/yesmalot-yt-u1raWhOYuX0.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>120</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>The Weekly Mitzva | Vayechi | Chesed</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/11_WeeklyMitzva_vayechi_5767_87_Tabory.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/11_WeeklyMitzva_vayechi_5767_87_Tabory.mp3?dest-id=12657</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1860</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המצווה השבועית | ויחי | כפייה על הצדקה</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/HaMitzvaHaShevuit11_Vayechi_5767_87_Tabory.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/HaMitzvaHaShevuit11_Vayechi_5767_87_Tabory.mp3?dest-id=410397</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1980</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דין שרטוט בתפילין מזוזות וספר תורה, כדרך להבנת משמעותם | מסכת גיטין - הרב אהרן פרידמן, ראש הישיבה</title>
+   <description>הרב אהרן פרידמן · ישיבת כרם ביבנה · גמרא</description>
+   <itunes:author>הרב אהרן פרידמן</itunes:author>
+   <enclosure url="https://media.transistor.fm/b33e6cb3/91cfefb4.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/b33e6cb3/91cfefb4.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>4620</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 8 - נזקי רעש | היחס לחוק ופיצוי על נזקי רעש</title>
+   <description>הרב איתיאל סופר · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב איתיאל סופר</itunes:author>
+   <enclosure url="https://media.transistor.fm/b41c02eb/e46b2034.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/b41c02eb/e46b2034.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2820</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>העיקר הכוונה? | אגדתא - מח | הרב בן ציון אלגאזי</title>
+   <description>הרב בן ציון · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב בן ציון</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173818/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173818/lesson.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רנ"ג - רנ"ו | יסודות השהייה והחזרה | הרב אמיתי בר תקוה</title>
+   <description>הרב אמיתי בר תקווה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אמיתי בר תקווה</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/132019625/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F1a1d93ec-7295-32cf-7fdd-c9075574514e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/132019625/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F1a1d93ec-7295-32cf-7fdd-c9075574514e.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רנ"ד - רנ"ו | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/132019363/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440254104-44100-2-a3922b5aacee5.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/132019363/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440254104-44100-2-a3922b5aacee5.m4a</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רנ"ג | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/132019272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440254058-44100-2-d153e71ab9ef98.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/132019272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440254058-44100-2-d153e71ab9ef98.m4a</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1380</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ז | משא דמשק | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131821528/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Faf6bde5c-25cc-0c61-43aa-5395ed87905b.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131821528/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Faf6bde5c-25cc-0c61-43aa-5395ed87905b.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ט"ז | המשך משא מואב | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131821511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F7718a1fc-1f64-1c2d-26fd-8150f707c8f8.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131821511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F7718a1fc-1f64-1c2d-26fd-8150f707c8f8.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים ס"ד - ס"ה | הרב אמיתי בר תקוה</title>
+   <description>הרב אמיתי בר תקווה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אמיתי בר תקווה</itunes:author>
+   <enclosure url="https://anchor.fm/s/118d58694/podcast/play/132023003/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F6aef1933-299a-0dad-9ffe-64e36586ba63.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/118d58694/podcast/play/132023003/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F6aef1933-299a-0dad-9ffe-64e36586ba63.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויחי: הולדת הסליחה | תורה פוגשת עולם – עיון בתורת הרב זקס – הרב שי גניזי</title>
+   <description>הרב זקס · ישיבת ירוחם · אמונה ומחשבה</description>
+   <itunes:author>הרב זקס</itunes:author>
+   <enclosure url="https://anchor.fm/s/10f7a9774/podcast/play/131972399/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440189479-44100-2-77ecb2f04fe948.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/10f7a9774/podcast/play/131972399/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440189479-44100-2-77ecb2f04fe948.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין לד</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/42c6059f-a59a-4ecd-9cff-ae20d97cfe29/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/42c6059f-a59a-4ecd-9cff-ae20d97cfe29/stream.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ט"ו | משא מואב | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131821476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F182269fa-57b5-25a3-dcac-9849fbaa9ad0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131821476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F182269fa-57b5-25a3-dcac-9849fbaa9ad0.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>240</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ד | איך נפלת משמים | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131821496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa9d09fe5-37a2-fed7-3020-322ee4abe3bb.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131821496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa9d09fe5-37a2-fed7-3020-322ee4abe3bb.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חוני המעגל (3) - בן המתחטא על אביו | 136</title>
+   <description>הרב יונתן רוזין · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב יונתן רוזין</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/b4fb0ca6-ae09-4b69-a655-6ca1f9536d6e/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/b4fb0ca6-ae09-4b69-a655-6ca1f9536d6e/stream.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mesilas Yesharim #38 (Perek 5 - the 3 things that hold a person back in Avodas Hashem)</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/8a15204e/2b264d4d.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/8a15204e/2b264d4d.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1740</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף ל''ג-ל''ד</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/81418ef3-b4cb-4d4c-af29-d56f60bfdbd7.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/81418ef3-b4cb-4d4c-af29-d56f60bfdbd7.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1320</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מבערגיר ועני - סיפורי מעשיות - הרב גד - שעור ח</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173467/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173467/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מבערגיר ועני - סיפורי מעשיות - הרב גד - שעור ז</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173466/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173466/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מבערגיר ועני - סיפורי מעשיות - הרב גד - שעור ו</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173465/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173465/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שאלות ותשובות בסוף השיעור - מעשה מבערגיר ועני - הרב גד</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173463/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173463/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2220</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מבערגיר ועני - סיפורי מעשיות - הרב גד - שעור ה</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173460/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173460/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מבערגיר ועני - סיפורי מעשיות - הרב גד - שעור ד</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173459/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173459/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>4080</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מבערגיר ועני - סיפורי מעשיות - הרב גד - שעור ג</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173458/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173458/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מבערגיר ועני - סיפורי מעשיות - הרב גד - שעור ב</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173456/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173456/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3180</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מבערגיר ועני - סיפורי מעשיות - הרב גד - שעור א</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173454/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173454/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיחה: איך משנים את המוטיבציה בעבודת ה' - הרב גד</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173453/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173453/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מחכם ותם - סיפורי מעשיות - הרב גד - שעור ח</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173450/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173450/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מחכם ותם - סיפורי מעשיות - הרב גד - שעור ז</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173449/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173449/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מחכם ותם - סיפורי מעשיות - הרב גד - שעור ו</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173448/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173448/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3180</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מחכם ותם - סיפורי מעשיות - הרב גד - שעור ה</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173447/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173447/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מחכם ותם - סיפורי מעשיות - הרב גד - שעור ד</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173445/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173445/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מחכם ותם - סיפורי מעשיות - הרב גד - שעור ג</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173442/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173442/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מחכם ותם - סיפורי מעשיות - הרב גד - שעור ב</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173441/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173441/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מחכם ותם - סיפורי מעשיות - הרב גד - שעור א</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173439/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173439/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3120</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מרב ובן יחיד - סיפורי מעשיות - הרב גד</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173437/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173437/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מזבוב ועכביש - סיפורי מעשיות - הרב גד - שעור ג</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173433/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173433/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מזבוב ועכביש - סיפורי מעשיות - הרב גד - שעור ב</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173430/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173430/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה מזבוב ועכביש - סיפורי מעשיות - הרב גד - שעור א (וסיום מעשה ממלך עניו)</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173429/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173429/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה ממלך עניו - סיפורי מעשיות - הרב גד - שעור א</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173426/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173426/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>4140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה ממלך שגזר שמד (סיום) ומעשה מבן מלך שהיה כולו אבנים טובות - סיפורי מעשיות - הרב גד</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173425/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173425/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3840</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מעשה ממלך שגזר שמד - סיפורי מעשיות - הרב גד - שעור א</title>
+   <description>הרב גד ונקרט · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב גד ונקרט</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77173422/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77173422/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>כשיש ספק – תברך! | דרכי חיים - שיעור 31 | הרב בן ציון אלגאזי</title>
+   <description>הרב בן ציון · ישיבת רמת גן · אמונה ומחשבה</description>
+   <itunes:author>הרב בן ציון</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/76448132/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/76448132/lesson.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>180</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ערכין כט-לד</title>
+   <description>רבני הישיבה · ישיבת ירוחם · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://s3.castbox.fm/f2/a5/e7/629249426fa54a01151b479fd2.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://s3.castbox.fm/f2/a5/e7/629249426fa54a01151b479fd2.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1320</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רנ"א - רנ"ב | מלאכה שנמשכת לתוך השבת | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131924545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F7d1e52b1-da1e-1107-718d-71e8b3378336.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131924545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F7d1e52b1-da1e-1107-718d-71e8b3378336.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>240</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ג' - תמורה בקורבן עכו"ם \ מלכות בלאו שאין בו מעשה</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5a80/podcast/play/131926932/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fb8431334-5182-0a16-636b-e4149d09ab6f.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5a80/podcast/play/131926932/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fb8431334-5182-0a16-636b-e4149d09ab6f.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>טעמי המצוות במשנת הרב זצ"ל</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/562b3656/6923e978.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/562b3656/6923e978.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2520</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויחי - אפרים ומנשה</title>
+   <description>הרב מרדכי פרומר · ישיבת מעלות יעקב הרצוג · פרשת השבוע</description>
+   <itunes:author>הרב מרדכי פרומר</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-shem-mishmuel/audio/yesmalot-91c25723463e60aa.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-shem-mishmuel/audio/yesmalot-91c25723463e60aa.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סרטונים רנ"א - רנ"ב| הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131944653/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440150216-44100-2-b827fda41a68c8.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131944653/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440150216-44100-2-b827fda41a68c8.m4a</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות שבת - מלאכת בורר</title>
+   <description>הרב שאול אלעזר · ישיבת כרם ביבנה · הלכה</description>
+   <itunes:author>הרב שאול אלעזר</itunes:author>
+   <enclosure url="https://media.transistor.fm/68ea4b36/a56b586f.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/68ea4b36/a56b586f.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ג | משא בבל | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131783646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F12ffae9a-0634-d2a8-2432-4850087ea1c7.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131783646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F12ffae9a-0634-d2a8-2432-4850087ea1c7.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ב | שירת הישועה | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131783591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F9dfab144-b6d6-aa03-2e10-fbe37abfcda5.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131783591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F9dfab144-b6d6-aa03-2e10-fbe37abfcda5.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מדוע ירושלים לא מוזכרת בשמה בתורה</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/12_shechem-beit-el-chevron-yerushalayim-rylevy_5787.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/12_shechem-beit-el-chevron-yerushalayim-rylevy_5787.mp3?dest-id=410397</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף לג</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/eca6a5b4-5e7c-4749-a753-84288e382b88/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/eca6a5b4-5e7c-4749-a753-84288e382b88/stream.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1320</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mesilas Yesharim #36</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/9b818c31/6c281a7f.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/9b818c31/6c281a7f.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1560</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mesilas Yesharim #35</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/6f28ade6/c3c4bfda.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/6f28ade6/c3c4bfda.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1500</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mesilas Yesharim #34</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/603f3fe4/4839c2eb.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/603f3fe4/4839c2eb.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1560</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף ל''ב-ל''ג</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/589e14e5-c5c8-450e-85b9-5a4fd0fc3381.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/589e14e5-c5c8-450e-85b9-5a4fd0fc3381.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1860</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שבועת אמת - איסור, רשות או מצווה</title>
+   <description>רבני הישיבה · ישיבת ירוחם · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/fb89a5d4/podcast/play/131622868/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439717575-44100-2-7fb85f83550b1.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fb89a5d4/podcast/play/131622868/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439717575-44100-2-7fb85f83550b1.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>4680</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ב' - פתיחת מסכת תמורה: מיפוי וסקירת המסכת, מניין המצוות ויסוד האיסור</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5a80/podcast/play/131831259/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F96c0f6c8-7806-073b-d692-382af3e81a4b.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5a80/podcast/play/131831259/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F96c0f6c8-7806-073b-d692-382af3e81a4b.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2160</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Song of Prayer - Shirat HaNeshama</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/c2f923a6/5484bcc0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/c2f923a6/5484bcc0.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עשרה בטבת | חיבוב הצרות | הרב ציון טוויל</title>
+   <description>הרב ציון טוויל · ישיבת נצר מטעי · אמונה ומחשבה</description>
+   <itunes:author>הרב ציון טוויל</itunes:author>
+   <enclosure url="https://media.transistor.fm/40ec6b2b/525a5618.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/40ec6b2b/525a5618.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רמ"ח - ר"נ | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131846736/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F440021995-44100-2-3872efa0ae812.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131846736/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F440021995-44100-2-3872efa0ae812.m4a</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1200</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רמ"ח - ר"נ | החובה להימנע מחילול שבת לפני השבת | הרב אמיתי בר תקוה</title>
+   <description>הרב אמיתי בר תקווה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אמיתי בר תקווה</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131846817/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F2bb8a744-9b65-b2d5-1909-780bea0626b7.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131846817/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F2bb8a744-9b65-b2d5-1909-780bea0626b7.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>240</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרק י"א - ויצא חוטר מגזע ישי</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F74a44bb0-1d83-18fc-34a8-1faf1f83cc26.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F74a44bb0-1d83-18fc-34a8-1faf1f83cc26.mp3</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י' | היתפאר גרזן על החוצב בו?! | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646205/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Fe384a193-82c7-3cde-023e-77eed82de2d9.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646205/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Fe384a193-82c7-3cde-023e-77eed82de2d9.mp3</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויגש - הפסקת הרעב בזכות יעקב</title>
+   <description>הרב מנשה וינר · ישיבת מעלות יעקב הרצוג · פרשת השבוע</description>
+   <itunes:author>הרב מנשה וינר</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-iyunim-parasha/audio/yesmalot-d0deba2e6b9278be.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-iyunim-parasha/audio/yesmalot-d0deba2e6b9278be.mp3</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3120</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ל"ד - הדרן למסכת ערכין, ערי הלויים לדורן ולדורות</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131783422/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa01b7743-009f-e8b7-4d2d-e35a95ddbd95.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131783422/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fa01b7743-009f-e8b7-4d2d-e35a95ddbd95.mp3</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2940</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רמ"ו - רמ"ז | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131786775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F439940894-44100-2-90cd984b3886e8.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131786775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F439940894-44100-2-90cd984b3886e8.m4a</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>840</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רמ"ו - רמ"ז | קשרים עסקיים עם גויים בשבת | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131783483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc597c0d9-cec9-e8da-684b-907027f61bcb.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131783483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc597c0d9-cec9-e8da-684b-907027f61bcb.mp3</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים ר"מ - רמ"א | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131660988/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439768410-44100-2-122dae887ff268.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131660988/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439768410-44100-2-122dae887ff268.m4a</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף לא</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/183aeb5b-64e6-4a02-a7aa-e42a7e8667b2/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/183aeb5b-64e6-4a02-a7aa-e42a7e8667b2/stream.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Erev Shabbat Program | Vayigash | Seeing God's Hand: Shabbat, Shema and Yosef's Reunions</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/ErevShabbatProgram5787_09_Vayigash_REBick.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/ErevShabbatProgram5787_09_Vayigash_REBick.mp3?dest-id=12657</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2520</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רמ"ב - רמ"ה | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131685902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439802244-44100-2-6be4660b3bc1e8.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131685902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439802244-44100-2-6be4660b3bc1e8.m4a</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ט' | ישועת יהודה ומפלת ישראל | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F5d8e70a8-146e-1bf1-503d-cb2fa4959f01.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F5d8e70a8-146e-1bf1-503d-cb2fa4959f01.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ח' | עוצו עצה ותופר | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fc288695a-4a78-0a6c-e7c8-4fcfe09bc978.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fc288695a-4a78-0a6c-e7c8-4fcfe09bc978.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רמ"ב - רמ"ה | כבוד שבת | הרב אמיתי בר תקוה</title>
+   <description>הרב אמיתי בר תקווה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אמיתי בר תקווה</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131679321/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F350a69fe-ee9a-dbcf-e0e9-0a708b64341c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131679321/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F350a69fe-ee9a-dbcf-e0e9-0a708b64341c.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ל"ג - קדושה ראשונה וקדושה שנייה \ הלכות מכירה והקדשה בבתי החצרים</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131686321/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F3a903d0f-758a-6d5e-d8a0-86e7aa1fecbd.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131686321/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F3a903d0f-758a-6d5e-d8a0-86e7aa1fecbd.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ל"ב - תקנת הלל ומתנה בכל כרחו \ חומה מימות יהושע בן נון ומשמעותה</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131670206/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F51575f06-0e9d-9f35-13df-abd1cb388d3d.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131670206/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F51575f06-0e9d-9f35-13df-abd1cb388d3d.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויגש - עם הנצח</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/cb6d2055-fe87-436a-9064-998d6c5073d4/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/cb6d2055-fe87-436a-9064-998d6c5073d4/stream.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1440</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף ל''א</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/4511bd12-a1f0-43ef-a618-4c56d1966a74.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/4511bd12-a1f0-43ef-a618-4c56d1966a74.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סדרה 2 שיעור 11 – תרומות - אכילת התרומה וקדושתה</title>
+   <description>רבני הישיבה · ישיבת תקוע · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/a38ca3de-9c2d-40dc-bde1-040c5b76c43d.mp3?source=rss&amp;ext=asset.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/a38ca3de-9c2d-40dc-bde1-040c5b76c43d.mp3?source=rss&amp;ext=asset.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ערכין כד-כט</title>
+   <description>רבני הישיבה · ישיבת ירוחם · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://s3.castbox.fm/63/df/d3/f0e95949ebad93230ba0896751.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://s3.castbox.fm/63/df/d3/f0e95949ebad93230ba0896751.m4a</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1620</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שפת אמת על הפרשה | פרשת ויגש | הרב יהושוע וידר</title>
+   <description>הרב יהושע וידר · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב יהושע וידר</itunes:author>
+   <enclosure url="https://media.transistor.fm/c2c4696e/f88cddc5.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/c2c4696e/f88cddc5.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הוולדות האומה | שיחות הרב צבי יהודה | פרשת ויגש | הרב ציון טוויל</title>
+   <description>רבני הישיבה · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/37140322/8773d779.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/37140322/8773d779.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3000</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עבודת ה' מחרות ועבדות | מאמר הדור | הרב יהושוע וידר</title>
+   <description>הרב יהושע וידר · ישיבת נצר מטעי · אמונה ומחשבה</description>
+   <itunes:author>הרב יהושע וידר</itunes:author>
+   <enclosure url="https://media.transistor.fm/02fdc791/3a9b7261.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/02fdc791/3a9b7261.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2940</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויגש | הרב אברהם שילר</title>
+   <description>הרב אברהם שילר · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב אברהם שילר</itunes:author>
+   <enclosure url="https://media.transistor.fm/6ce5607f/5a8ba486.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/6ce5607f/5a8ba486.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1740</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הוולדות האומה | שיחות הרב צבי יהודה | פרשת ויגש | הרב ציון טוויל</title>
+   <description>הרב ציון טוויל · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב ציון טוויל</itunes:author>
+   <enclosure url="https://media.transistor.fm/6e954fea/92110ffc.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/6e954fea/92110ffc.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3000</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויגש | הרב אברהם שילר</title>
+   <description>הרב אברהם שילר · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב אברהם שילר</itunes:author>
+   <enclosure url="https://media.transistor.fm/719a74e0/fe5bc09b.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/719a74e0/fe5bc09b.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1740</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שפת אמת על הפרשה | פרשת ויגש | הרב יהושוע וידר</title>
+   <description>הרב יהושע וידר · ישיבת נצר מטעי · פרשת השבוע</description>
+   <itunes:author>הרב יהושע וידר</itunes:author>
+   <enclosure url="https://media.transistor.fm/34da03d8/9491921b.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/34da03d8/9491921b.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות קריאת התורה חלק חמישי</title>
+   <description>הרב שמואל אריאל · ישיבת ירוחם · הלכה</description>
+   <itunes:author>הרב שמואל אריאל</itunes:author>
+   <enclosure url="https://anchor.fm/s/fb9137b8/podcast/play/131679545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439796246-44100-2-4b3eb036221658.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fb9137b8/podcast/play/131679545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439796246-44100-2-4b3eb036221658.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רל"ה - רל"ט | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131590107/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439668261-44100-2-6dffdb5d7b768.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131590107/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439668261-44100-2-6dffdb5d7b768.m4a</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1080</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף ל</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/ae647d2e-34ea-4a7a-a1c8-cd52fc273311/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/ae647d2e-34ea-4a7a-a1c8-cd52fc273311/stream.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1380</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Talking Machshava | 9 | Why Were We Created?</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/09_talking-machshava-rebick-reweber_5787.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/09_talking-machshava-rebick-reweber_5787.mp3?dest-id=12657</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מיוחד! יומולדת 60 ל... | חידוש מהגוש | מדוע נבחרה ארץ גושן | ויגש | הרב יעקב מדן והרב אמנון בזק</title>
+   <description>הרב יעקב מדן · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב יעקב מדן</itunes:author>
+   <enclosure url="https://anchor.fm/s/f93023e4/podcast/play/131591224/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669751-44100-2-ab53f92c7d9878.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f93023e4/podcast/play/131591224/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669751-44100-2-ab53f92c7d9878.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>אורח חיים בשנה - שיעור מיוחד! מבט כולל על עולם הברכות - הרב מאיר ליכטנשטיין</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · הלכה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131594590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fa5792e2b-d839-a197-f87b-62af7641cd1d.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131594590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fa5792e2b-d839-a197-f87b-62af7641cd1d.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>4140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עיון בפרשת ויגש | מהאיחוד המרגש לגלות הטרגית | הרב משה ליכטנשטיין</title>
+   <description>הרב משה ליכטנשטיין · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב משה ליכטנשטיין</itunes:author>
+   <enclosure url="https://anchor.fm/s/10d9b0330/podcast/play/131590925/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669395-44100-2-80d7d3082ae618.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/10d9b0330/podcast/play/131590925/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669395-44100-2-80d7d3082ae618.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2700</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קריאות ספרותיות בפרשה | "כמה ימי שני חייך" | חזרה מקשרת | ויגש | פרופ' יונתן גרוסמן</title>
+   <description>פרופ' יונתן גרוסמן · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>פרופ' יונתן גרוסמן</itunes:author>
+   <enclosure url="https://anchor.fm/s/11893434c/podcast/play/131591077/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669580-44100-2-bd82aed30efb48.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11893434c/podcast/play/131591077/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669580-44100-2-bd82aed30efb48.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>840</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משיכות חכמה | יוסף כמודל למנהיגות מוסרית | ויגש | הרב שלמה ברין</title>
+   <description>הרב שלמה ברין · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב שלמה ברין</itunes:author>
+   <enclosure url="https://anchor.fm/s/118e8c3f8/podcast/play/131590993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669469-44100-2-b4a242e82b4768.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/118e8c3f8/podcast/play/131590993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439669469-44100-2-b4a242e82b4768.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קריאות ספרותיות בפרשת השבוע | ויגש | "כמה ימי שני חייך" | חזרה מקשרת</title>
+   <description>רבני הישיבה · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/11_kriot-sifrutiot-beparashat-hashavua_Vayigash_5787_ygrossman.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/11_kriot-sifrutiot-beparashat-hashavua_Vayigash_5787_ygrossman.mp3?dest-id=410397</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>840</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויגש | מהאיחוד המרגש לגלות הטרגית</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/Vayigash5787heb_RMLichtenstein.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/Vayigash5787heb_RMLichtenstein.mp3?dest-id=410397</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2700</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף ל'</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/264a1500-85ec-4776-a866-33b2e8a82140.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/264a1500-85ec-4776-a866-33b2e8a82140.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1920</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויגש - וילקט יוסף</title>
+   <description>רבני הישיבה · ישיבת תקוע · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/7ec52e15-a68f-49ee-a3f5-bd552234bc4e.mp3?source=rss&amp;ext=asset.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/7ec52e15-a68f-49ee-a3f5-bd552234bc4e.mp3?source=rss&amp;ext=asset.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>5160</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות כשרות- הקדמה | צורבא מרבנן - רט | הרב בן ציון אלגאזי</title>
+   <description>הרב בן ציון · ישיבת רמת גן · הלכה</description>
+   <itunes:author>הרב בן ציון</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77111470/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77111470/lesson.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מה עושים כשאין שום מוצא? | שפת אמת לפרשת ויגש תרל''א | הרב יהושע שפירא</title>
+   <description>הרב יהושע שפירא · ישיבת רמת גן · פרשת השבוע</description>
+   <itunes:author>הרב יהושע שפירא</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77111207/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77111207/lesson.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>החיים לא נעים במעגל! | שיעור לפרשת ויגש | הרב דודי דודקביץ</title>
+   <description>הרב דודי דודקביץ · ישיבת רמת גן · פרשת השבוע</description>
+   <itunes:author>הרב דודי דודקביץ</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/77078638/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/77078638/lesson.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2820</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויגש - למה יוסף הזכיר לאחים שהם מכרו אותו?</title>
+   <description>הרב מנשה וינר · ישיבת מעלות יעקב הרצוג · פרשת השבוע</description>
+   <itunes:author>הרב מנשה וינר</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-haara/audio/yesmalot-yt-7MHUxweMKFk.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-haara/audio/yesmalot-yt-7MHUxweMKFk.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>120</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים ר"מ - רמ"א | תשמיש המיטה | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131623010/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F78517754-2f4d-d888-ade4-68a83af90d4c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131623010/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F78517754-2f4d-d888-ade4-68a83af90d4c.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תלמוד עדיף או מעשה עדיף? | רה"י הרב יצחק שילת</title>
+   <description>הרב יצחק שילת · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב יצחק שילת</itunes:author>
+   <enclosure url="https://audio3.redcircle.com/episodes/d6da2349-498d-48fe-9c2c-f849ee1d76ce/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio3.redcircle.com/episodes/d6da2349-498d-48fe-9c2c-f849ee1d76ce/stream.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2160</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ימין ושמאל - תפקיד האורות מול בניית הכלים</title>
+   <description>הרב יהושע ויצמן · ישיבת מעלות יעקב הרצוג · אמונה ומחשבה</description>
+   <itunes:author>הרב יהושע ויצמן</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-musar/audio/yesmalot-8b1c3d57d351af0a.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-musar/audio/yesmalot-8b1c3d57d351af0a.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1740</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ז' | הישמר והשקט | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F683438cd-df47-d943-2243-df4c7986902e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F683438cd-df47-d943-2243-df4c7986902e.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ו' | השליחות של ישעיהו | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646072/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F9fbf435b-249c-bfe9-2d4c-59021e7ee181.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646072/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F9fbf435b-249c-bfe9-2d4c-59021e7ee181.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויגש - בני ישראל הבאים מצרימה</title>
+   <description>הרב שמואל גלייזר · ישיבת ירוחם · אמונה ומחשבה</description>
+   <itunes:author>הרב שמואל גלייזר</itunes:author>
+   <enclosure url="https://anchor.fm/s/fd4bf390/podcast/play/131634983/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439734637-44100-2-d8414a86aee6f8.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fd4bf390/podcast/play/131634983/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439734637-44100-2-d8414a86aee6f8.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ramban on Vayigash</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/a57a74e7/908f761e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/a57a74e7/908f761e.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2700</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תפארת ישראל למהר"ל | שיעור 12</title>
+   <description>הרב יצחק דעי · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב יצחק דעי</itunes:author>
+   <enclosure url="https://media.transistor.fm/a9640807/c03aaea3.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/a9640807/c03aaea3.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3060</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף כט</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/bbff1217-0ed1-4b2d-ae83-4b8762a33744/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/bbff1217-0ed1-4b2d-ae83-4b8762a33744/stream.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1080</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב איתיאל סופר | ויגש תשפ"ז</title>
+   <description>הרב איתיאל סופר · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב איתיאל סופר</itunes:author>
+   <enclosure url="https://media.transistor.fm/9b6fae68/73f2d22e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/9b6fae68/73f2d22e.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב ניר ישי | ויגש תשפ"ז</title>
+   <description>הרב ניר ישי · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב ניר ישי</itunes:author>
+   <enclosure url="https://media.transistor.fm/530fd1af/f44c325a.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/530fd1af/f44c325a.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Rabbi Zvi Davidson | Vayigash 5787</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/ba0af77e/1364ef7a.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/ba0af77e/1364ef7a.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף כ''ט</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/cad96051-c45d-4dbb-a86e-1f014bf07602.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/cad96051-c45d-4dbb-a86e-1f014bf07602.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mind of a Monotheist | 11 | Vayigash 5787 | A Question of Responsibility</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/MOAM_ParashatHashavua5787_11__Vayigash_RDDebow.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/MOAM_ParashatHashavua5787_11__Vayigash_RDDebow.mp3?dest-id=12657</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2220</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Vayigash | Yaakov's Daughters and Yosef's Sons</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/Vayigash5787_RYEtshalom.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/Vayigash5787_RYEtshalom.mp3?dest-id=12657</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ה' | משל הכרם ונבואות 'הוי' | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131539525/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F7c890c6a-abfa-83fb-8f04-17b30135e329.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131539525/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F7c890c6a-abfa-83fb-8f04-17b30135e329.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ד' | הישועה שלאחר יום ה' | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131539379/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F13ea6ee1-4b39-63da-0858-7c7c4801144c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131539379/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F13ea6ee1-4b39-63da-0858-7c7c4801144c.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רל"ה - רל"ט | קריאת שמע שעל המיטה - לימוד תורה או הגנה? | הרב אמיתי בר תקוה</title>
+   <description>הרב אמיתי בר תקווה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אמיתי בר תקווה</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131533914/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2Fc3b1c5da-dd15-6462-6e12-b9396053d261.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131533914/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2Fc3b1c5da-dd15-6462-6e12-b9396053d261.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ל"א - "בית מושב עיר חומה": טעם הדין והלכותיו</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131554099/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F217a684e-8873-dac2-0c96-9ce97de08e4f.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131554099/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F217a684e-8873-dac2-0c96-9ce97de08e4f.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2520</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>בין ישראל לעמים | 10 | גר תושב (ב)</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/10_bein-yisrael-laamim_5787_rnbuchs.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/10_bein-yisrael-laamim_5787_rnbuchs.mp3?dest-id=410397</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2160</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויגש - הנס הנסתר</title>
+   <description>הרב רן כלילי · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב רן כלילי</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/4a13013b-764d-4b9a-afa7-30616423af46/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/4a13013b-764d-4b9a-afa7-30616423af46/stream.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אלי שיינפלד | ועשיתים לעץ אחד - כוחות הרוח והחומר בעם ישראל</title>
+   <description>הרב אלי שיינפלד · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב אלי שיינפלד</itunes:author>
+   <enclosure url="https://media.transistor.fm/05b91d8e/ba05e5cb.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/05b91d8e/ba05e5cb.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2340</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב יצחק לוי | אמירה לגוי בשבת - הקדמה חלק א</title>
+   <description>הרב יצחק לוי · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב יצחק לוי</itunes:author>
+   <enclosure url="https://media.transistor.fm/1e028f13/37753fb9.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/1e028f13/37753fb9.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2340</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סיפור ממלכת השדים | מעשה מחיגר - פרק ח | הרב איתמר אלדר</title>
+   <description>הרב איתמר אלדר · ישיבת אורות שאול · אמונה ומחשבה</description>
+   <itunes:author>הרב איתמר אלדר</itunes:author>
+   <enclosure url="https://anchor.fm/s/11284368c/podcast/play/131534285/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439595820-44100-2-e092de855b3858.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11284368c/podcast/play/131534285/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439595820-44100-2-e092de855b3858.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2880</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויגש: אנוכי ארד עמך מצרימה | ר' לוי יצחק מברדיצ'ב</title>
+   <description>הרב חיים וולפסון · ישיבת ירוחם · אמונה ומחשבה</description>
+   <itunes:author>הרב חיים וולפסון</itunes:author>
+   <enclosure url="https://anchor.fm/s/fd3ea0a0/podcast/play/131453095/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439482590-44100-2-7d859c76d293a.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fd3ea0a0/podcast/play/131453095/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439482590-44100-2-7d859c76d293a.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>"בָּר֤וּךְ אַבְרָם֙ לְאֵ֣ל עֶלְי֔וֹן קֹנֵ֖ה שָׁמַ֥יִם וָאָֽרֶץ"(מג,ו)</title>
+   <description>הרב יהושע ויצמן · ישיבת מעלות יעקב הרצוג · אמונה ומחשבה</description>
+   <itunes:author>הרב יהושע ויצמן</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-midrash-raba/audio/yesmalot-6dbd6d7b22d4e185.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-midrash-raba/audio/yesmalot-6dbd6d7b22d4e185.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1320</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויגש - "מים עמוקים עצה בלב איש" - הזוהר הקדוש על מחילה</title>
+   <description>הרב יהושע ויצמן · ישיבת מעלות יעקב הרצוג · פרשת השבוע</description>
+   <itunes:author>הרב יהושע ויצמן</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-lichyot/audio/yesmalot-7dde8b4c852a38e2.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-lichyot/audio/yesmalot-7dde8b4c852a38e2.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שמואל ב פרק ה</title>
+   <description>הרב אהרן פרידמן · ישיבת כרם ביבנה · תנ"ך</description>
+   <itunes:author>הרב אהרן פרידמן</itunes:author>
+   <enclosure url="https://media.transistor.fm/6513e42f/bd4e5ded.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/6513e42f/bd4e5ded.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2640</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב אהרן פרידמן - ראש הישיבה | "אשרי הגבר" - זה יוסף</title>
+   <description>הרב אהרן פרידמן · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב אהרן פרידמן</itunes:author>
+   <enclosure url="https://media.transistor.fm/8fa256d4/b12dffb3.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/8fa256d4/b12dffb3.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ג' | יום ה' - הסרת גאוות המנהיגים והנשים | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131381177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F9b508789-339a-5055-0129-e2466f864b33.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131381177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F9b508789-339a-5055-0129-e2466f864b33.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלידה עד שיבה | 10 | גידול ילדים בגשמיות</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/10_mi-leida-ad-seiva_5787_rjyeselsohn.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/10_mi-leida-ad-seiva_5787_rjyeselsohn.mp3?dest-id=410397</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף כח</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/86322d1d-aa19-49df-940e-46796953a38b/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/86322d1d-aa19-49df-940e-46796953a38b/stream.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מבוא לדין שרטוט בכתבי הקודש | מסכת גיטין - הרב גבריאל סרף, ראש הישיבה</title>
+   <description>הרב גבריאל סרף · ישיבת כרם ביבנה · גמרא</description>
+   <itunes:author>הרב גבריאל סרף</itunes:author>
+   <enclosure url="https://media.transistor.fm/718018ea/d54ec4bc.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/718018ea/d54ec4bc.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>6420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף כ''ח</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/271888f5-8cbb-4ad4-922a-83d4ed2242d9.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/271888f5-8cbb-4ad4-922a-83d4ed2242d9.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1860</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>"הרע שהוא טוב" - מה שלמדתי מסבא ומגורלו של יעקב אבינו | פרשת ויגש הגות וערכים | הרב תמיר גרנות</title>
+   <description>הרב תמיר גרנות · ישיבת אורות שאול · פרשת השבוע</description>
+   <itunes:author>הרב תמיר גרנות</itunes:author>
+   <enclosure url="https://anchor.fm/s/f9079af0/podcast/play/131374267/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439369766-44100-2-b83dce04270a4.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f9079af0/podcast/play/131374267/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439369766-44100-2-b83dce04270a4.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1020</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ויגש: השגחה של גנן | תורה פוגשת עולם – עיון בתורת הרב זקס – הרב שי גניזי</title>
+   <description>הרב זקס · ישיבת ירוחם · אמונה ומחשבה</description>
+   <itunes:author>הרב זקס</itunes:author>
+   <enclosure url="https://anchor.fm/s/10f7a9774/podcast/play/131440018/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439464835-44100-2-10abf95f52b1e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/10f7a9774/podcast/play/131440018/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439464835-44100-2-10abf95f52b1e.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1380</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mesilas Yesharim #33</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/046cfa24/d1809580.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/046cfa24/d1809580.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1560</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רל"ב - רל"ד | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131456735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439486765-44100-2-ab855304437cc.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131456735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439486765-44100-2-ab855304437cc.m4a</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1080</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חובות הלבבות | שער הבחינה - פרק ד | הרב יהושוע וידר</title>
+   <description>הרב יהושע וידר · ישיבת נצר מטעי · אמונה ומחשבה</description>
+   <itunes:author>הרב יהושע וידר</itunes:author>
+   <enclosure url="https://media.transistor.fm/7aa0ceaf/a5d2b46c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/7aa0ceaf/a5d2b46c.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1620</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חובות הלבבות | שער הבחינה - פרק ד | הרב יהושוע וידר</title>
+   <description>הרב יהושע וידר · ישיבת נצר מטעי · אמונה ומחשבה</description>
+   <itunes:author>הרב יהושע וידר</itunes:author>
+   <enclosure url="https://media.transistor.fm/21d0ae67/2f349d2d.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/21d0ae67/2f349d2d.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1620</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רל"ב - רל"ד | מנחה גדולה ומנחה קטנה | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131456588/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439486509-44100-2-37fe6d667dd8f8.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131456588/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439486509-44100-2-37fe6d667dd8f8.m4a</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף ל' - גאולת שדה אחוזה, והשוואתה לגאולת עבד עברי</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131478628/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F193e2b29-7c43-b538-6a7f-8b23b81a55e7.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131478628/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F193e2b29-7c43-b538-6a7f-8b23b81a55e7.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2340</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חוני המעגל (2) - לקרא בין השורות | 135</title>
+   <description>הרב יונתן רוזין · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב יונתן רוזין</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/a4a70b06-5c13-48a8-a2ae-cce45e13473d/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/a4a70b06-5c13-48a8-a2ae-cce45e13473d/stream.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויגש - ציונות והתבוללות בפרשה</title>
+   <description>הרב יצחק ג'מאל · ישיבת כרם ביבנה · פרשת השבוע</description>
+   <itunes:author>הרב יצחק ג'מאל</itunes:author>
+   <enclosure url="https://media.transistor.fm/b9c75a17/18253bc0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/b9c75a17/18253bc0.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2700</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור 7 - נזקי רעש | רעש הנובע מדבר מצוה</title>
+   <description>הרב איתיאל סופר · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב איתיאל סופר</itunes:author>
+   <enclosure url="https://media.transistor.fm/7354e15b/144716ef.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/7354e15b/144716ef.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2760</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף כז</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/a79e1d7a-5cca-440e-94d8-741f97a8b781/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/a79e1d7a-5cca-440e-94d8-741f97a8b781/stream.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1500</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף כ''ז</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/469de995-e920-4b02-876d-c501dd8510f4.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/469de995-e920-4b02-876d-c501dd8510f4.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1860</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>The Weekly Mitzva | Vayigash | Hebrew in Halakha and Hashkafa</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/10_WeeklyMitzva_vayigash_5767_87_Tabory.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/10_WeeklyMitzva_vayigash_5767_87_Tabory.mp3?dest-id=12657</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1980</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רכ"ו - רל"א | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131380418/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439378295-44100-2-a1713a48b26958.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131380418/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439378295-44100-2-a1713a48b26958.m4a</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק א' | נבואת הפתיחה של ספר ישעיהו | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131381060/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F26ddcb8b-6328-3ec8-f892-e5cdec6684d0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131381060/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F26ddcb8b-6328-3ec8-f892-e5cdec6684d0.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק כ"ה | החורבן - חתימת ספר מלכים | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131380638/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F54178446-ded8-b851-c635-2970de2c57e8.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131380638/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F54178446-ded8-b851-c635-2970de2c57e8.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף כ"ט - השלמת דיני חרם \ פתיחה להלכות מכירת קרקעות בזמן שהיובל נוהג</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131386926/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F1a87b0cb-0d24-1ea6-95b2-09c36182346c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131386926/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F1a87b0cb-0d24-1ea6-95b2-09c36182346c.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2400</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>המצווה השבועית | ויגש | לשון הקודש</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/HaMitzvaHaShevuit10_Vayigash_5767_87_Tabory.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/HaMitzvaHaShevuit10_Vayigash_5767_87_Tabory.mp3?dest-id=410397</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת ויגש - איפוקו של יוסף</title>
+   <description>הרב מרדכי פרומר · ישיבת מעלות יעקב הרצוג · פרשת השבוע</description>
+   <itunes:author>הרב מרדכי פרומר</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-shem-mishmuel/audio/yesmalot-ca6305f8c681a668.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-shem-mishmuel/audio/yesmalot-ca6305f8c681a668.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1080</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ב' | יום ה' - הסרת הגאווה האנושית | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131381113/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F0fb7329a-5465-d0ed-675c-945d4d09c000.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131381113/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F0fb7329a-5465-d0ed-675c-945d4d09c000.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רכ"ו - רל"א | ברכות שמברכים בימות הגשמים | הרב אמיתי בר תקוה</title>
+   <description>הרב אמיתי בר תקווה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אמיתי בר תקווה</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131397509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fb96bc1b2-804b-75d9-371a-3d7ee4199770.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131397509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fb96bc1b2-804b-75d9-371a-3d7ee4199770.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות בישול בשבת - הטמנה</title>
+   <description>הרב שאול אלעזר · ישיבת כרם ביבנה · הלכה</description>
+   <itunes:author>הרב שאול אלעזר</itunes:author>
+   <enclosure url="https://media.transistor.fm/f3e2b85f/5bf15a69.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/f3e2b85f/5bf15a69.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2880</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רכ"ד | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131280670/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439242837-44100-2-cccb2a99f9b858.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131280670/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439242837-44100-2-cccb2a99f9b858.m4a</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף כו</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/2a7aec76-b7ad-4ebe-a745-015e3821e206/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/2a7aec76-b7ad-4ebe-a745-015e3821e206/stream.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף כב</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/22914058-88fc-48ab-b667-db9a2ed9bfdc/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/22914058-88fc-48ab-b667-db9a2ed9bfdc/stream.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1500</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף כ''ו</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/7b95e7bf-bdbe-4f1f-be38-a02f0a2a0646.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/7b95e7bf-bdbe-4f1f-be38-a02f0a2a0646.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1680</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סדרה 2 שיעור 10 – תרומות - זר שאכל תרומה בשוגג או במזיד</title>
+   <description>רבני הישיבה · ישיבת תקוע · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/52fcbaf2-ef6a-47de-ade0-a36d56994609.mp3?source=rss&amp;ext=asset.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/52fcbaf2-ef6a-47de-ade0-a36d56994609.mp3?source=rss&amp;ext=asset.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ערכין יז-כד</title>
+   <description>רבני הישיבה · ישיבת ירוחם · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://s3.castbox.fm/8a/2f/41/08c46a42a583f32082d8191285.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://s3.castbox.fm/8a/2f/41/08c46a42a583f32082d8191285.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1440</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רכ"ה | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131319535/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439295128-44100-2-119e88661ee828.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131319535/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439295128-44100-2-119e88661ee828.m4a</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רכ"ד | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131280670/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F46c6148c-232c-cea1-9bbd-91252c861daa.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131280670/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F46c6148c-232c-cea1-9bbd-91252c861daa.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק כ"ד | יהויקים וצדקיהו | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131319831/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F0f3ba61d-b421-1f44-c564-c381d8110a27.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131319831/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F0f3ba61d-b421-1f44-c564-c381d8110a27.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק כ"ג | מהפיכת יאשיהו | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131319785/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F6ea85c97-1842-3a14-adfe-d2a0abe12636.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131319785/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F6ea85c97-1842-3a14-adfe-d2a0abe12636.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רכ"ה | ברכת "שהחיינו" | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131319643/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439295380-44100-2-c82902696d0768.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131319643/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439295380-44100-2-c82902696d0768.m4a</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>240</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף כ"ח - ביסוד דין חרם: קללה, ברכה וקדושה; חרמי כוהנים וחרמי גבוה</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131309810/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2Ffa338fb6-fc79-4e73-1d5d-dc603fe2cecf.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131309810/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2Ffa338fb6-fc79-4e73-1d5d-dc603fe2cecf.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2760</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מהותה של חברון ומשמעות המהלך כולו</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/torah/11_shechem-beit-el-chevron-yerushalayim-rylevy_5787.mp3?dest-id=410397" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/torah/11_shechem-beit-el-chevron-yerushalayim-rylevy_5787.mp3?dest-id=410397</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1800</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שיעור | תענית וחלום</title>
+   <description>הרב עומרי קראוס · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>הרב עומרי קראוס</itunes:author>
+   <enclosure url="https://media.transistor.fm/f43790c4/bb368e23.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/f43790c4/bb368e23.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2580</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק כ"ב | יאשיהו מוצא את ספר התורה | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131143102/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F6c4d5ffd-f866-21d4-a79b-6d1c6fa4787e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131143102/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F6c4d5ffd-f866-21d4-a79b-6d1c6fa4787e.mp3</guid>
+   <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק כ"א | חטאי מנשה | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131142982/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Ffc62199f-b5fb-73c7-26d6-d0b268bf9426.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131142982/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Ffc62199f-b5fb-73c7-26d6-d0b268bf9426.mp3</guid>
+   <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רכ"א - רכ"ג | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131142784/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439055777-44100-2-ce8bbbff50b888.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131142784/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439055777-44100-2-ce8bbbff50b888.m4a</guid>
+   <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רכ"ד | ברכות החכמים והמלכים | הרב אמיתי בר תקוה</title>
+   <description>הרב אמיתי בר תקווה · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב אמיתי בר תקווה</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131162819/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F5d19190a-2ca9-0875-c7bc-456ec9b1a3a9.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131162819/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F5d19190a-2ca9-0875-c7bc-456ec9b1a3a9.mp3</guid>
+   <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף כ"ז - פדיון שדה אחוזה ומכירה פומבית בזמן שאין היובל נוהג</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131262293/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F162103f1-d09b-1cb7-de62-39bfecddc431.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131262293/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F162103f1-d09b-1cb7-de62-39bfecddc431.mp3</guid>
+   <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2520</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תורת המספרים | נר שמיני | הרב אוריה דור | חנוכה תשפ"ז</title>
+   <description>הרב אוריה דור · ישיבת הר עציון · מועדים</description>
+   <itunes:author>הרב אוריה דור</itunes:author>
+   <enclosure url="https://anchor.fm/s/fbb05044/podcast/play/130625566/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438334373-44100-2-a62b9880817b6.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fbb05044/podcast/play/130625566/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438334373-44100-2-a62b9880817b6.mp3</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק כ' | מחלת חזקיהו וביקור מלך בבל |הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131142940/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F9ec7ec75-6c10-4382-9550-b94978afaa32.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131142940/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F9ec7ec75-6c10-4382-9550-b94978afaa32.mp3</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק י"ט | מלאך ה' מכה בצבא אשור | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131143200/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fa5543c00-052e-eb2e-aab9-462307446484.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131143200/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fa5543c00-052e-eb2e-aab9-462307446484.mp3</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רכ"א - רכ"ג | ברכת הטוב והמטיב | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131006887/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438865024-44100-2-be98f75ad80ba8.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131006887/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438865024-44100-2-be98f75ad80ba8.m4a</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רי"ט - ר"כ | ברכת הגומל | הרב אמיתי קר תקוה</title>
+   <description>הרב אמיתי קר · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב אמיתי קר</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131142716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F629aafa8-4df5-2b77-3e29-28374454c785.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131142716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F629aafa8-4df5-2b77-3e29-28374454c785.mp3</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מקץ - איך מתייחסים לאחים?</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/540db7ab-b264-40e5-80a1-c0b1ccd20e59/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/540db7ab-b264-40e5-80a1-c0b1ccd20e59/stream.mp3</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מקץ - איך להגשים חלום?</title>
+   <description>הרב רן כלילי · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב רן כלילי</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/a28f4fb0-446f-496e-8fa1-406c14685411/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/a28f4fb0-446f-496e-8fa1-406c14685411/stream.mp3</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>840</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף כ''ד</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/14c61496-1d4d-47da-a6f8-1485505561b7.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/14c61496-1d4d-47da-a6f8-1485505561b7.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1920</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף כ"ו - חלוקת שדה לכהנים ביובל: פדיון או מתנות כהונה?</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131162735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F1e18a230-31ab-d8ea-1995-fa266d06f28c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131162735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F1e18a230-31ab-d8ea-1995-fa266d06f28c.mp3</guid>
+   <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2040</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רי"ח | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131067928/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438951828-44100-2-8ecd92ff400838.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131067928/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438951828-44100-2-8ecd92ff400838.m4a</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף כ''ג</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/8bc9f97d-824b-4dfa-924e-72d3dbe67e79.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/8bc9f97d-824b-4dfa-924e-72d3dbe67e79.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1920</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת מקץ - "ופרעה חולם", למה לא "ויחלום פרעה"?</title>
+   <description>הרב מנשה וינר · ישיבת מעלות יעקב הרצוג · פרשת השבוע</description>
+   <itunes:author>הרב מנשה וינר</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-haara/audio/yesmalot-yt-dd6S9Erb6FI.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-haara/audio/yesmalot-yt-dd6S9Erb6FI.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>120</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חידוש מהגוש | אחיכם אחר - מה הבין יעקב? | פרשת מקץ | תשפ"ז | הרב יעקב מדן והרב אמנון בזק</title>
+   <description>הרב יעקב מדן · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב יעקב מדן</itunes:author>
+   <enclosure url="https://anchor.fm/s/f93023e4/podcast/play/131076675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438964012-44100-2-37a32e5f3fa19.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f93023e4/podcast/play/131076675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438964012-44100-2-37a32e5f3fa19.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>עיון בפרשת מקץ | בין סיפורי יוסף למגילת אסתר ומשמעותם | הרב משה ליכטנשטיין</title>
+   <description>הרב משה ליכטנשטיין · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב משה ליכטנשטיין</itunes:author>
+   <enclosure url="https://anchor.fm/s/10d9b0330/podcast/play/131076773/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438964190-44100-2-3b65583e8d475.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/10d9b0330/podcast/play/131076773/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438964190-44100-2-3b65583e8d475.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1620</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>קריאות ספרותיות בפרשה | הגביע באמתחת בנימין | מילה מנחה | מקץ | פרופ' יונתן גרוסמן</title>
+   <description>פרופ' יונתן גרוסמן · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>פרופ' יונתן גרוסמן</itunes:author>
+   <enclosure url="https://anchor.fm/s/11893434c/podcast/play/131077069/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438964579-44100-2-aa9bb063f2f2f.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11893434c/podcast/play/131077069/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438964579-44100-2-aa9bb063f2f2f.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1140</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרשת מקץ - כי עמך מקור חיים</title>
+   <description>רבני הישיבה · ישיבת תקוע · פרשת השבוע</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/e5fd3fd3-9209-4d9e-974e-8b92fa641c1f.mp3?source=rss&amp;ext=asset.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/e5fd3fd3-9209-4d9e-974e-8b92fa641c1f.mp3?source=rss&amp;ext=asset.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>4080</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דרוש חנוכה תשפ''ז | הרב יהושע שפירא</title>
+   <description>הרב יהושע שפירא · ישיבת רמת גן · תנ"ך</description>
+   <itunes:author>הרב יהושע שפירא</itunes:author>
+   <enclosure url="https://api.spreaker.com/download/episode/76932130/lesson.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://api.spreaker.com/download/episode/76932130/lesson.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>7260</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תורת המספרים | נר שביעי | הרב ישי יסלזון | חנוכה תשפ"ז</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · מועדים</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/fbb05044/podcast/play/130625557/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438334379-44100-2-600df0a5ada8a.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fbb05044/podcast/play/130625557/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438334379-44100-2-600df0a5ada8a.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רי"ט - ר"כ | הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/131109534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F439009565-44100-2-3ed960fdb309b.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/131109534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F439009565-44100-2-3ed960fdb309b.m4a</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>960</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק י"ח | מלכות חזקיהו | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131090118/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F3492269c-5092-01fe-31a3-07909a1826b9.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131090118/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F3492269c-5092-01fe-31a3-07909a1826b9.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק י"ז | גלות ממלכת ישראל | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131090048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fd276f1ea-11dc-82ba-ec63-33629872dffc.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131090048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fd276f1ea-11dc-82ba-ec63-33629872dffc.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף כ"ד - פרטי הלכות פדיון שדה אחוזה, וחלוקה לכהנים בשדה שלא נפדתה עד היובל</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131109608/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F516430ae-61df-f92b-4e46-1ed9af10f8b4.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131109608/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F516430ae-61df-f92b-4e46-1ed9af10f8b4.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1980</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>משיכות חכמה | יוסף בבית ספר למנהיגות בבית הסוהר | מקץ | הרב שלמה ברין</title>
+   <description>הרב שלמה ברין · ישיבת הר עציון · פרשת השבוע</description>
+   <itunes:author>הרב שלמה ברין</itunes:author>
+   <enclosure url="https://anchor.fm/s/118e8c3f8/podcast/play/131077150/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438964685-44100-2-6008a623c19f98.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/118e8c3f8/podcast/play/131077150/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438964685-44100-2-6008a623c19f98.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>960</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מקץ: מלכות היא לא סיפור אישי | ר' לוי יצחק מברדיצ'ב</title>
+   <description>הרב חיים וולפסון · ישיבת ירוחם · אמונה ומחשבה</description>
+   <itunes:author>הרב חיים וולפסון</itunes:author>
+   <enclosure url="https://anchor.fm/s/fd3ea0a0/podcast/play/130916880/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438739781-44100-2-48ffea1cde6bf8.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fd3ea0a0/podcast/play/130916880/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438739781-44100-2-48ffea1cde6bf8.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ramban on Mikeitz</title>
+   <description>רבני הישיבה · ישיבת כרם ביבנה · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://media.transistor.fm/63d36815/2e35769e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/63d36815/2e35769e.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2340</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Miketz | Yosef's Brilliant Interpretation; and Psalm 30</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/Miketz-Chanuka5787_RYEtshalom.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/Miketz-Chanuka5787_RYEtshalom.mp3?dest-id=12657</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב ידידיה כהנא | מקץ חנוכה תשפ"ז</title>
+   <description>הרב ידידיה כהנא · ישיבת כרם ביבנה · מועדים</description>
+   <itunes:author>הרב ידידיה כהנא</itunes:author>
+   <enclosure url="https://media.transistor.fm/7dc28906/71217e96.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/7dc28906/71217e96.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב שרון יוסט | מקץ חנוכה תשפ"ז</title>
+   <description>הרב שרון יוסט · ישיבת כרם ביבנה · מועדים</description>
+   <itunes:author>הרב שרון יוסט</itunes:author>
+   <enclosure url="https://media.transistor.fm/3667971a/f056cba0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://media.transistor.fm/3667971a/f056cba0.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף כ''ב</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/a718d50f-0015-4097-8598-cad82c220667.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/a718d50f-0015-4097-8598-cad82c220667.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1860</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הלכות חנוכה - סוף הזמן, שמנים ותפילות</title>
+   <description>הרב שמואל אריאל · ישיבת ירוחם · הלכה</description>
+   <itunes:author>הרב שמואל אריאל</itunes:author>
+   <enclosure url="https://anchor.fm/s/fb9137b8/podcast/play/130933324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438762733-44100-2-c663dada7789c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fb9137b8/podcast/play/130933324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438762733-44100-2-c663dada7789c.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mind of a Monotheist | 10 | Miketz 5787 | The Mother of all Rifts</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/MOAM_ParashatHashavua5787_10__Miketz_RDDebow.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/MOAM_ParashatHashavua5787_10__Miketz_RDDebow.mp3?dest-id=12657</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1980</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>שליח בהדלקת נרות? | הרב ישי אנגלמן</title>
+   <description>הרב ישי אנגלמן · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי אנגלמן</itunes:author>
+   <enclosure url="https://audio3.redcircle.com/episodes/2ee6147c-2ff6-40ea-9857-67433eef3316/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio3.redcircle.com/episodes/2ee6147c-2ff6-40ea-9857-67433eef3316/stream.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3960</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מהות חג החנוכה והדלקת הנרות | הרב שמואל מרגליות יפה שלזינגר</title>
+   <description>הרב שמואל מרגליות · ישיבת ברכת משה מעלה אדומים · תנ"ך</description>
+   <itunes:author>הרב שמואל מרגליות</itunes:author>
+   <enclosure url="https://audio3.redcircle.com/episodes/7381759a-11e4-4eab-9b8e-c8b82c50545b/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio3.redcircle.com/episodes/7381759a-11e4-4eab-9b8e-c8b82c50545b/stream.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2820</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ליקוטי מוהר"ן • תורה כ׳ - חלק ב׳</title>
+   <description>רבני הישיבה · ישיבת תקוע · חסידות וקבלה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/fd00f666-e3c6-49aa-9644-a5233310bfca:3a3047be-e26e-4077-ac87-ce8fba7648f8.mp3?source=rss&amp;ext=asset.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/fd00f666-e3c6-49aa-9644-a5233310bfca:3a3047be-e26e-4077-ac87-ce8fba7648f8.mp3?source=rss&amp;ext=asset.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2340</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ליקוטי מוהר"ן • תורה כ׳ - חלק א׳</title>
+   <description>רבני הישיבה · ישיבת תקוע · חסידות וקבלה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/c11b528f-95e9-40e1-bd99-c5f9cf088ee7:a732ee47-6574-41ec-b6cc-deb041fa1aa6.mp3?source=rss&amp;ext=asset.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/c11b528f-95e9-40e1-bd99-c5f9cf088ee7:a732ee47-6574-41ec-b6cc-deb041fa1aa6.mp3?source=rss&amp;ext=asset.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2580</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מלכים ב' פרק ט"ו | התפוררות ממלכת ישראל | הרב ספי אליאש</title>
+   <description>הרב ספי אליאש · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב ספי אליאש</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/130951146/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F88ebbb96-5ca7-7b09-5586-867fa54b1203.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/130951146/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F88ebbb96-5ca7-7b09-5586-867fa54b1203.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימן רי"ח | ברכה על מקום שנעשה בו נס | הרב תני בדנרש</title>
+   <description>הרב תני בדנרש · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב תני בדנרש</itunes:author>
+   <enclosure url="https://anchor.fm/s/119f7e8dc/podcast/play/131006850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438864947-44100-2-a9206d720de4f.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/119f7e8dc/podcast/play/131006850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438864947-44100-2-a9206d720de4f.m4a</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף כ"ד - "הוצאה לפועל": מסדרין לבעל חוב ולהקדש \ פתיחה להלכות מקדיש שדה אחוזה</title>
+   <description>רבני הישיבה · ישיבת הר עציון · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://anchor.fm/s/11a2d5c10/podcast/play/131045757/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Faf3abd3d-3263-618e-c7ff-491000f7d8c0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11a2d5c10/podcast/play/131045757/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Faf3abd3d-3263-618e-c7ff-491000f7d8c0.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>2820</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חנוכה: יוון שבתוכנו | תורה פוגשת עולם – עיון בתורת הרב זקס – הרב שי גניזי | חנוכה בישיבת ירוחם</title>
+   <description>הרב זקס · ישיבת ירוחם · מועדים</description>
+   <itunes:author>הרב זקס</itunes:author>
+   <enclosure url="https://anchor.fm/s/10f7a9774/podcast/play/130995461/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438849668-44100-2-c8527fa2fabed8.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/10f7a9774/podcast/play/130995461/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438849668-44100-2-c8527fa2fabed8.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1500</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תורת המספרים | נר שישי | הרב אביעד בר-אשר | חנוכה תשפ"ז</title>
+   <description>הרב אביעד בר אשר · ישיבת הר עציון · מועדים</description>
+   <itunes:author>הרב אביעד בר אשר</itunes:author>
+   <enclosure url="https://anchor.fm/s/fbb05044/podcast/play/130625556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438334369-44100-2-77057beeb1762.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fbb05044/podcast/play/130625556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438334369-44100-2-77057beeb1762.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>300</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>סימנים רי"ג - רט"ו| הרב ישי יסלזון</title>
+   <description>הרב ישי יסלזון · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>הרב ישי יסלזון</itunes:author>
+   <enclosure url="https://anchor.fm/s/116279374/podcast/play/130909924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438729592-44100-2-124905768413b.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/116279374/podcast/play/130909924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438729592-44100-2-124905768413b.m4a</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>דף יומי - מסכת ערכין דף כא</title>
+   <description>הרב חיים סבתו · ישיבת ברכת משה מעלה אדומים · גמרא</description>
+   <itunes:author>הרב חיים סבתו</itunes:author>
+   <enclosure url="https://audio4.redcircle.com/episodes/e3bfa17c-06d2-4424-ab59-ec14588cb398/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio4.redcircle.com/episodes/e3bfa17c-06d2-4424-ab59-ec14588cb398/stream.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1200</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מסכת ערכין דף כ''א</title>
+   <description>רבני הישיבה · ישיבת תקוע · גמרא</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://pinecast.com/listen/12dc695b-4609-412c-a1f8-44b0604488e8.m4a?source=rss&amp;ext=asset.m4a" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://pinecast.com/listen/12dc695b-4609-412c-a1f8-44b0604488e8.m4a?source=rss&amp;ext=asset.m4a</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1620</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>במקום לטפל בשדה של השני - תטפל בשדה שלך</title>
+   <description>הרב מאיר בזק · ישיבת מעלות יעקב הרצוג · אמונה ומחשבה</description>
+   <itunes:author>הרב מאיר בזק</itunes:author>
+   <enclosure url="https://yesmalot-podcast.media-384.workers.dev/maalot-etzot/audio/yesmalot-yt-GqTEu1mVX0c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yesmalot-podcast.media-384.workers.dev/maalot-etzot/audio/yesmalot-yt-GqTEu1mVX0c.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>60</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lishma and Mixed Motives: Serving God Honestly</title>
+   <description>רבני הישיבה · ישיבת הר עציון · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://traffic.libsyn.com/secure/kmtt/08_talking-machshava-rebick-reweber_5787.mp3?dest-id=12657" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://traffic.libsyn.com/secure/kmtt/08_talking-machshava-rebick-reweber_5787.mp3?dest-id=12657</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1860</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>תורת המספרים | נר חמישי | רה"י הרב יעקב מדן | חנוכה תשפ"ז</title>
+   <description>הרב יעקב מדן · ישיבת הר עציון · מועדים</description>
+   <itunes:author>הרב יעקב מדן</itunes:author>
+   <enclosure url="https://anchor.fm/s/fbb05044/podcast/play/130788696/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438559732-44100-2-29b1693e337058.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/fbb05044/podcast/play/130788696/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438559732-44100-2-29b1693e337058.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>900</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הייחודיות היהודית | הרב יאיר אטון</title>
+   <description>הרב יאיר אטון · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>הרב יאיר אטון</itunes:author>
+   <enclosure url="https://audio3.redcircle.com/episodes/18d967af-403f-448b-a59c-5c46985e617b/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio3.redcircle.com/episodes/18d967af-403f-448b-a59c-5c46985e617b/stream.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ברכת שעשה ניסים | הרב יהושע כץ</title>
+   <description>הרב יהושע כץ · ישיבת ברכת משה מעלה אדומים · תנ"ך</description>
+   <itunes:author>הרב יהושע כץ</itunes:author>
+   <enclosure url="https://audio3.redcircle.com/episodes/8f8f43c1-c4e3-4337-a2c1-58c9a51ca716/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio3.redcircle.com/episodes/8f8f43c1-c4e3-4337-a2c1-58c9a51ca716/stream.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>3000</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>פרק 2 - הקמת הישיבה</title>
+   <description>רבני הישיבה · ישיבת ברכת משה מעלה אדומים · אמונה ומחשבה</description>
+   <itunes:author>רבני הישיבה</itunes:author>
+   <enclosure url="https://audio1.redcircle.com/episodes/ab9017ad-0642-4af8-98ca-7fc14849cc8e/stream.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://audio1.redcircle.com/episodes/ab9017ad-0642-4af8-98ca-7fc14849cc8e/stream.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1740</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מפתרון חלומות פרעה לפשר החלומות של זיגמונד פרויד | פרשת מקץ הגות וערכים | הרב תמיר גרנות</title>
+   <description>הרב תמיר גרנות · ישיבת אורות שאול · פרשת השבוע</description>
+   <itunes:author>הרב תמיר גרנות</itunes:author>
+   <enclosure url="https://anchor.fm/s/f9079af0/podcast/play/130843470/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438634792-44100-2-5963313d700c58.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/f9079af0/podcast/play/130843470/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438634792-44100-2-5963313d700c58.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>1380</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>חנוכה: להאיר בלי לשרוף – הרב עידו הבר | חנוכה בישיבת ירוחם</title>
+   <description>הרב עידו הבר · ישיבת ירוחם · מועדים</description>
+   <itunes:author>הרב עידו הבר</itunes:author>
+   <enclosure url="https://anchor.fm/s/10f7a9774/podcast/play/130572799/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438263425-44100-2-3879b8387a668.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/10f7a9774/podcast/play/130572799/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438263425-44100-2-3879b8387a668.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

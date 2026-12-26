@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>הרב יאיר רהט · אוצר שיעורי הישיבות</title>
+  <link>https://avrahamopi.github.io/otzar-shiurim/</link>
+  <atom:link href="https://avrahamopi.github.io/otzar-shiurim/feeds/rav-1fce5d68.xml" rel="self" type="application/rss+xml"/>
+  <language>he</language>
+  <description>שיעורי הרב יאיר רהט.</description>
+  <itunes:author>אוצר שיעורי הישיבות</itunes:author>
+  <itunes:owner><itunes:name>YOUR NAME</itunes:name><itunes:email>you@example.com</itunes:email></itunes:owner>
+  <itunes:image href="https://avrahamopi.github.io/otzar-shiurim/feeds/cover.jpg"/>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>ישעיהו פרק כ"ג | משא צור | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/132136655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F6935f056-c2de-70e4-ce63-51b28dd81111.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/132136655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F6935f056-c2de-70e4-ce63-51b28dd81111.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק כ"ב | משא גיא חיזיון | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/132136654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F2bd333c6-6e6e-22d4-80ae-186b1c8a147f.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/132136654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F2bd333c6-6e6e-22d4-80ae-186b1c8a147f.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק כ"א | משאות מדבר ים, דומה ובערב | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/132019803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F5e98139e-2a40-10b7-85d9-e39d4ae7e9cd.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/132019803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F5e98139e-2a40-10b7-85d9-e39d4ae7e9cd.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק כ' | בשנת בוא תרתן אשדודה | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131924471/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F41ead937-8ebf-648d-3429-f3f20294cc53.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131924471/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F41ead937-8ebf-648d-3429-f3f20294cc53.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>360</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ט | משא מצרים | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131893140/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fbc3999a7-1ebf-c1d2-e060-5a779fa52371.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131893140/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fbc3999a7-1ebf-c1d2-e060-5a779fa52371.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ח | הנבואה לארץ כוש | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131893112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fc362f84b-d5af-d889-4cfa-38ddc1438bf1.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131893112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fc362f84b-d5af-d889-4cfa-38ddc1438bf1.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ז | משא דמשק | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131821528/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Faf6bde5c-25cc-0c61-43aa-5395ed87905b.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131821528/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Faf6bde5c-25cc-0c61-43aa-5395ed87905b.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ט"ז | המשך משא מואב | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131821511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F7718a1fc-1f64-1c2d-26fd-8150f707c8f8.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131821511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F7718a1fc-1f64-1c2d-26fd-8150f707c8f8.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ט"ו | משא מואב | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131821476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F182269fa-57b5-25a3-dcac-9849fbaa9ad0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131821476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F182269fa-57b5-25a3-dcac-9849fbaa9ad0.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>240</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ד | איך נפלת משמים | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131821496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa9d09fe5-37a2-fed7-3020-322ee4abe3bb.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131821496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa9d09fe5-37a2-fed7-3020-322ee4abe3bb.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ג | משא בבל | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131783646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F12ffae9a-0634-d2a8-2432-4850087ea1c7.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131783646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F12ffae9a-0634-d2a8-2432-4850087ea1c7.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>480</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י"ב | שירת הישועה | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131783591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F9dfab144-b6d6-aa03-2e10-fbe37abfcda5.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131783591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F9dfab144-b6d6-aa03-2e10-fbe37abfcda5.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק י' | היתפאר גרזן על החוצב בו?! | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646205/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Fe384a193-82c7-3cde-023e-77eed82de2d9.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646205/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Fe384a193-82c7-3cde-023e-77eed82de2d9.mp3</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ט' | ישועת יהודה ומפלת ישראל | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F5d8e70a8-146e-1bf1-503d-cb2fa4959f01.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F5d8e70a8-146e-1bf1-503d-cb2fa4959f01.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ח' | עוצו עצה ותופר | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fc288695a-4a78-0a6c-e7c8-4fcfe09bc978.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fc288695a-4a78-0a6c-e7c8-4fcfe09bc978.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ז' | הישמר והשקט | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F683438cd-df47-d943-2243-df4c7986902e.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F683438cd-df47-d943-2243-df4c7986902e.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>780</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ו' | השליחות של ישעיהו | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131646072/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F9fbf435b-249c-bfe9-2d4c-59021e7ee181.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131646072/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F9fbf435b-249c-bfe9-2d4c-59021e7ee181.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ה' | משל הכרם ונבואות 'הוי' | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131539525/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F7c890c6a-abfa-83fb-8f04-17b30135e329.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131539525/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F7c890c6a-abfa-83fb-8f04-17b30135e329.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>660</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ד' | הישועה שלאחר יום ה' | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131539379/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F13ea6ee1-4b39-63da-0858-7c7c4801144c.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131539379/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F13ea6ee1-4b39-63da-0858-7c7c4801144c.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>420</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ג' | יום ה' - הסרת גאוות המנהיגים והנשים | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131381177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F9b508789-339a-5055-0129-e2466f864b33.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131381177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F9b508789-339a-5055-0129-e2466f864b33.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>540</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק א' | נבואת הפתיחה של ספר ישעיהו | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131381060/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F26ddcb8b-6328-3ec8-f892-e5cdec6684d0.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131381060/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F26ddcb8b-6328-3ec8-f892-e5cdec6684d0.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>720</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ישעיהו פרק ב' | יום ה' - הסרת הגאווה האנושית | הרב יאיר רהט</title>
+   <description>הרב יאיר רהט · ישיבת הר עציון · תנ"ך</description>
+   <itunes:author>הרב יאיר רהט</itunes:author>
+   <enclosure url="https://anchor.fm/s/11890f060/podcast/play/131381113/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F0fb7329a-5465-d0ed-675c-945d4d09c000.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://anchor.fm/s/11890f060/podcast/play/131381113/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F0fb7329a-5465-d0ed-675c-945d4d09c000.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <itunes:duration>600</itunes:duration><itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
