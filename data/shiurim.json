@@ -129,6 +129,30 @@
 "sr": "Mesillas Yesharim | Rabbi Zvi Davidson (Yeshivat Kerem B'Yavneh)"
 },
 {
+"t": "סימן רס\"ו | הרב ישי יסלזון",
+"r": "הרב ישי יסלזון",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://anchor.fm/s/116279374/podcast/play/132377957/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F440728994-44100-2-49280c3fc0476.m4a",
+"d": 14,
+"dt": "2026-12-27",
+"id": "a97cec46-9a0e-490c-8e62-5d136c70ec20",
+"sr": "אורח חיים בשנה - שיעורים עם הרב ישי יסלזון"
+},
+{
+"t": "דף ט' - תמורה בבהמת אחרים \\ שתי תמורות בבהמה אחת",
+"r": "רבני הישיבה",
+"c": "גמרא",
+"y": "har-etzion",
+"v": null,
+"a": "https://anchor.fm/s/11a2d5a80/podcast/play/132378048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fae44b994-7b23-c688-6b73-fdbc581018fa.mp3",
+"d": 39,
+"dt": "2026-12-27",
+"id": "0c20093d-040b-4513-ac2e-6b9b2fa30ece",
+"sr": "דף יומי הר עציון - תמורה"
+},
+{
 "t": "אזכרה קדושי הישיבה תשפ\"ז",
 "r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
@@ -421,6 +445,18 @@
 "dt": "2026-12-25",
 "id": "145bbd93-cc84-4585-8d22-25f721200cc5",
 "sr": "ישיבת נצר מטעי הרב יהושע וידר | פרשת שבוע"
+},
+{
+"t": "Ramban on Vayechi",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/f450bff7/f78d8b1b.mp3",
+"d": 48,
+"dt": "2026-12-25",
+"id": "db0852e3-2cf3-41e1-8d5c-7d5f402b8394",
+"sr": "Ramban on the Parsha | Rabbi Shlomo Friedman (Yeshivat Kerem B'Yavneh)"
 },
 {
 "t": "חשיבות החינוך בדורנו | הרב אבינועם הורוביץ והרב יהונתן גלינסקי",
@@ -862,6 +898,18 @@
 "dt": "2026-12-24",
 "id": "c0306742-2178-4f15-ae0d-8731014c6a61",
 "sr": "כרם ביבנה - שיעורים מיוחדים"
+},
+{
+"t": "תפארת ישראל למהר\"ל | שיעור 13",
+"r": "הרב יצחק דעי",
+"c": "אמונה ומחשבה",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/2876fe12/d16f8201.mp3",
+"d": 43,
+"dt": "2026-12-24",
+"id": "61343a52-0507-4e44-881a-52c9cdb8360b",
+"sr": "מהר\"ל | הרב יצחק דעי (ישיבת כרם ביבנה)"
 },
 {
 "t": "הרב יצחק לוי | אמירה לגוי בשבת - הקדמה (חלק ב)",
@@ -1438,6 +1486,18 @@
 "dt": "2026-12-22",
 "id": "0d5c8a16-a309-4c66-bbd4-71fcc4c044e5",
 "sr": "ממדבר מתנה – הפודקאסט של ישיבת ההסדר ירוחם"
+},
+{
+"t": "פרשת ויחי - שעבוד מצרים על מה ולמה",
+"r": "הרב יצחק ג'מאל",
+"c": "פרשת השבוע",
+"y": "kerem-byavneh",
+"v": null,
+"a": "https://media.transistor.fm/96211d2c/ffbc2c03.mp3",
+"d": 45,
+"dt": "2026-12-22",
+"id": "260c773d-857f-4dd7-9631-30027aefa715",
+"sr": "רמב\"ן על התורה | הרב יצחק ג׳מאל (ישיבת כרם ביבנה)"
 },
 {
 "t": "דף יומי - מסכת ערכין לד",
@@ -353922,5 +353982,49 @@
 "d": null,
 "dt": "",
 "src": "https://www.yavinoam.org/index2.php?id=6546&lang=HEB"
+},
+{
+"t": "שיעור 5 - הלכות בונה | מחיצות, גגות וכובעים בשבת",
+"r": "רבני הישיבה",
+"c": "הלכה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7177.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7177&lang=HEB"
+},
+{
+"t": "לימוד קודם לתפילה",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7176.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7176&lang=HEB"
+},
+{
+"t": "אורות ישראל | פרק ז’ | פסקה ב’",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7175.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7175&lang=HEB"
+},
+{
+"t": "רעב וצמא פטורים מתפילה, אכילה לפני עלות השחר",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "birkat-yosef",
+"v": null,
+"a": "https://yelonmore.s3.eu-west-1.amazonaws.com/7174.mp3",
+"d": null,
+"dt": "",
+"src": "https://www.yelonmoreh.co.il/index2.php?id=7174&lang=HEB"
 }
 ]
