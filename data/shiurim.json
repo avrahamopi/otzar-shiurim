@@ -37,7 +37,7 @@
 },
 {
 "t": "Using Non Jewish Names | Shiur by Rav Asher Weiss | Parshas Shemos 5787",
-"r": "",
+"r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
 "y": "afikei-daat",
 "v": "isEQMGWTRTo",
@@ -46,7 +46,7 @@
 },
 {
 "t": "Short Thought for Parshas Shemos | by Rav Asher Weiss | 5787",
-"r": "",
+"r": "רבני הישיבה",
 "c": "אמונה ומחשבה",
 "y": "afikei-daat",
 "v": "w37Getjj4Q0",
@@ -172,6 +172,30 @@
 "dt": "2027-01-01",
 "id": "https://api.spreaker.com/episode/77326460",
 "sr": "ישיבת רמת גן - שיעורי הרב דודי דודקביץ - פרשת שבוע ומועדים"
+},
+{
+"t": "סימן רע\"ה | הרב ישי יסלזון",
+"r": "הרב ישי יסלזון",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://anchor.fm/s/116279374/podcast/play/132779283/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F441260290-44100-2-dc0ac6ccb3e19.m4a",
+"d": 9,
+"dt": "2027-01-01",
+"id": "dfe1107a-b05c-4ed8-9b7c-b3c44c03e76f",
+"sr": "אורח חיים בשנה - שיעורים עם הרב ישי יסלזון"
+},
+{
+"t": "סימן רע\"ה | קריאה לאור הנר | אמיתי בר תקוה",
+"r": "רבני הישיבה",
+"c": "אמונה ומחשבה",
+"y": "har-etzion",
+"v": null,
+"a": "https://anchor.fm/s/119f7e8dc/podcast/play/132779366/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fa48d31e6-198c-1f5c-4133-4b0042ca7086.mp3",
+"d": 6,
+"dt": "2027-01-01",
+"id": "33f9b8cf-5b16-40b1-871e-24a44a9e485a",
+"sr": "אורח חיים בשנה - ההרחבה היומית"
 },
 {
 "t": "סימן רע\"ב | על איזה יין מקדשים | הרב אמיתי בר תקוה",
