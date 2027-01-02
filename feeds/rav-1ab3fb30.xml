@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>הרב שמואל אליהו · אוצר שיעורי הישיבות</title>
+  <link>https://avrahamopi.github.io/otzar-shiurim/</link>
+  <atom:link href="https://avrahamopi.github.io/otzar-shiurim/feeds/rav-1ab3fb30.xml" rel="self" type="application/rss+xml"/>
+  <language>he</language>
+  <description>שיעורי הרב שמואל אליהו.</description>
+  <itunes:author>אוצר שיעורי הישיבות</itunes:author>
+  <itunes:owner><itunes:name>YOUR NAME</itunes:name><itunes:email>you@example.com</itunes:email></itunes:owner>
+  <itunes:image href="https://avrahamopi.github.io/otzar-shiurim/feeds/cover.jpg"/>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>24 תכשיטי הכלה: הסוד של לימוד התנ"ך והגאולה | הרב שמואל אליהו</title>
+   <description>הרב שמואל אליהו · ישיבת שדרות – אפיקי דעת · תנ"ך
+וידאו: https://www.youtube.com/watch?v=qZNwuJHy6CQ</description>
+   <itunes:author>הרב שמואל אליהו</itunes:author>
+   <enclosure url="https://sderot.org/wp-content/uploads/2026/08/qZNwuJHy6CQ.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://sderot.org/wp-content/uploads/2026/08/qZNwuJHy6CQ.mp3</guid>
+   <pubDate>Thu, 21 May 2026 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>מה עתיד להיות | הרב שמואל אליהו | כנס תשובה תשפ"ה</title>
+   <description>הרב שמואל אליהו · ישיבת שדרות – אפיקי דעת · תנ"ך
+וידאו: https://www.youtube.com/watch?v=jPbNWxTlm6w</description>
+   <itunes:author>הרב שמואל אליהו</itunes:author>
+   <enclosure url="https://sderot.org/wp-content/uploads/2026/08/jPbNWxTlm6w.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://sderot.org/wp-content/uploads/2026/08/jPbNWxTlm6w.mp3</guid>
+   <pubDate>Thu, 18 Sep 2025 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב שמואל אליהו – סליחות בישיבה | מ"אשמנו מכל עם" לנברכו בך כל משפחות האדמה" | כנס תשובה – התשפ"ג</title>
+   <description>הרב שמואל אליהו · ישיבת שדרות – אפיקי דעת · תנ"ך
+וידאו: https://www.youtube.com/watch?v=8JIxGcr06ZI</description>
+   <itunes:author>הרב שמואל אליהו</itunes:author>
+   <enclosure url="https://sderot.org/wp-content/uploads/2026/08/8JIxGcr06ZI.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://sderot.org/wp-content/uploads/2026/08/8JIxGcr06ZI.mp3</guid>
+   <pubDate>Sun, 10 Sep 2023 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב שמואל אליהו - חג השבועות - ייעוד עם ישראל בעולם</title>
+   <description>הרב שמואל אליהו · ישיבת אבינועם · תנ"ך</description>
+   <itunes:author>הרב שמואל אליהו</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5737.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5737.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>הרב שמואל אליהו - לא לחשוב על עצמנו - יום פטירת רחל אמנו</title>
+   <description>הרב שמואל אליהו · ישיבת ברכת יוסף · תנ"ך</description>
+   <itunes:author>הרב שמואל אליהו</itunes:author>
+   <enclosure url="https://yelonmore.s3.eu-west-1.amazonaws.com/5354.mp3" length="0" type="audio/mpeg"/>
+   <guid isPermaLink="false">https://yelonmore.s3.eu-west-1.amazonaws.com/5354.mp3</guid>
+   <pubDate>Wed, 01 Jan 2020 12:00:00 +0000</pubDate>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
